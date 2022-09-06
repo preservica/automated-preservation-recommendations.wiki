@@ -387,7 +387,7 @@ Many recommendations reflect historic or current identification uncertainty:
 |x-fmt/236|WordStar for MS-DOS Document|5.5|<21/03/2012 would have been extension only|
 |x-fmt/238|Microsoft Access Database|95|<01/04/2010 would have been extension only|
 |x-fmt/239|Microsoft Access Database|97|<01/04/2010 would have been extension only|
-|x-fmt/240|Microsoft Access Database|2000|<21/01/2020 very sm chance of alternative identification|
+|x-fmt/240|Microsoft Access Database|2000|<21/01/2020 very small chance of alternative identification|
 |x-fmt/241|Microsoft Access Database|2002|<01/04/2010 would have been extension only|
 |x-fmt/242|Microsoft FoxPro Database|2.6|x-fmt/242 should be periodically recharacterised as extension only. .dbf has a clutch of formats without signature so may benefit from file format research|
 |x-fmt/243|Microsoft Project|4|<27/10/2021 could be alternative MPP version|
@@ -473,8 +473,8 @@ Many recommendations reflect historic or current identification uncertainty:
 |x-fmt/384|Quicktime| |<17/12/2015 could be a more specific identification outcome as ProRes or MPEG4 (from 23/09/2014)|
 |x-fmt/385|MPEG-1 Program Stream| |<23/09/2014 should be recharacterised as they may be fmt/425, or <17/07/2014 as they may be x-fmt/386|
 |x-fmt/386|MPEG-2 Program Stream| |<23/09/2014 should be recharacterised as they may be fmt/425, or <17/07/2014 as they may clash with x-fmt/385|
-|x-fmt/387|Exchangeable Image File Format (Uncompressed)|2.2|<25/07/2017 - very sm possibility of alternative TIFF subset|
-|x-fmt/388|Exchangeable Image File Format (Uncompressed)|2.1|<25/07/2017 - very sm possibility of alternative TIFF subset|
+|x-fmt/387|Exchangeable Image File Format (Uncompressed)|2.2|<25/07/2017 - very small possibility of alternative TIFF subset|
+|x-fmt/388|Exchangeable Image File Format (Uncompressed)|2.1|<25/07/2017 - very small possibility of alternative TIFF subset|
 |x-fmt/392|JP2 (JPEG 2000 part 1)| |<28/08/2012 - could be other format in JPEG 2000 family|
 |x-fmt/399|Exchangeable Image File Format (Uncompressed)|2|<25/07/2017 may get a more specific identification outcome as an alternative TIFF derivative|
 |x-fmt/400|StarOffice Writer|5.x|<17/12/2015 would have been extension only|
