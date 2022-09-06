@@ -4,6 +4,7 @@ Many recommendations reflect historic or current identification uncertainty:
 
 * File formats that have never had a 'signature-based' identification mechanism (i.e. those that were identified by extension alone) may benefit from periodic re-identification, in case PRONOM has been updated with a matching signature pattern that will result in a more certain identification outcome. Note that some formats, such as CSV or plain text files may never be able to be given a file format identification signature, so these may be poor candidates for re-identification as are unlikely to gain a new positive identification outcome.
 * Files that previously lacked a positive 'signature-based' identification outcome in cases where the reported file format now has one, are likely to benefit from one-off re-identification, as they should either gain a positive identification outcome, or may no longer be presumed to be of a given format type, which can be a useful prompt for further investigation to uncover the specific format.
+* Entries marked 'name update' alone are generally considered low priority. re-identification in this case is likely beneficial for consistency, particularly with regard to file format reports.
 
 |PUID|Format Name|Format Version|Recommended Action|
 |-----|-----|-----|-----|
@@ -25,15 +26,6 @@ Many recommendations reflect historic or current identification uncertainty:
 |fmt/18|Acrobat PDF 1.4 - Portable Document Format|1.4|<14/02/2022 Possibly a pdf subset such as PDF/A or PDF/X - new PDF/A ID variants were introduced v101|
 |fmt/19|Acrobat PDF 1.5 - Portable Document Format|1.5|<14/02/2022 Possibly a pdf subset such as PDF/A or PDF/X - new PDF/A ID variants were introduced v101|
 |fmt/20|Acrobat PDF 1.6 - Portable Document Format|1.6|<14/02/2022 Possibly a pdf subset such as PDF/A or PDF/X - new PDF/A ID variants were introduced v101|
-|fmt/21|AutoCAD Drawing|1|Because the asset numbers are similar or identical, implies most are extension only - warrants investigation|
-|fmt/22|AutoCAD Drawing|1.2|Because the asset numbers are similar or identical, implies most are extension only - warrants investigation|
-|fmt/23|AutoCAD Drawing|1.3|Because the asset numbers are similar or identical, implies most are extension only - warrants investigation|
-|fmt/24|AutoCAD Drawing|1.4|Because the asset numbers are similar or identical, implies most are extension only - warrants investigation|
-|fmt/25|AutoCAD Drawing|2|Because the asset numbers are similar or identical, implies most are extension only - warrants investigation|
-|fmt/26|AutoCAD Drawing|2.1|Because the asset numbers are similar or identical, implies most are extension only - warrants investigation|
-|fmt/27|AutoCAD Drawing|2.2|Because the asset numbers are similar or identical, implies most are extension only - warrants investigation|
-|fmt/28|AutoCAD Drawing|2.5|Because the asset numbers are similar or identical, implies most are extension only - warrants investigation|
-|fmt/29|AutoCAD Drawing|2.6|Because the asset numbers are similar or identical, implies most are extension only - warrants investigation|
 |fmt/37|Microsoft Word for Windows Document|1|It appears that almost  of the fmt/37 are likely to have been tentative, extension-only ID, so would recommend recharacterising, however this will most likely cover the same set of other doc file formats that never previously had signatures, e.g. Wordperf|
 |fmt/38|Microsoft Word for Windows Document|2|It appears that many of the fmt/38 are likely to have been tentative, extension-only ID, so would recommend recharacterising, however this will most likely cover the same set of other doc file formats that never previously had signatures, e.g. Wordperfect|
 |fmt/40|Microsoft Word Document|97-2003|x-fmt/43 used to be identified as fmt/40|
@@ -56,23 +48,6 @@ Many recommendations reflect historic or current identification uncertainty:
 |fmt/61|Microsoft Excel 97 Workbook (xls)|8|<17/09/2018 may get a more specific outcome|
 |fmt/62|Microsoft Excel 2000-2003 Workbook (xls)|8X|fmt/62 should be recharacterised as they should identify as something else - likely fmt/61 due to the container signature - however fmt/62 should also likely be deprecated unless a more accurate distinct signature can be found|
 |fmt/63|Drawing Interchange File Format (ASCII)|Generic|<01/10/2020 may get a more specific identification outcome|
-|fmt/64|Drawing Interchange File Format (ASCII)|1|Because the asset numbers are similar or identical, implies most are extension only - warrants investigation|
-|fmt/65|Drawing Interchange File Format (ASCII)|1.2|Because the asset numbers are similar or identical, implies most are extension only - warrants investigation|
-|fmt/66|Drawing Interchange File Format (ASCII)|1.3|Because the asset numbers are similar or identical, implies most are extension only - warrants investigation|
-|fmt/67|Drawing Interchange File Format (ASCII)|1.4|Because the asset numbers are similar or identical, implies most are extension only - warrants investigation|
-|fmt/68|Drawing Interchange File Format (ASCII)|2|Because the asset numbers are similar or identical, implies most are extension only - warrants investigation|
-|fmt/69|Drawing Interchange File Format (ASCII)|2.1|Because the asset numbers are similar or identical, implies most are extension only - warrants investigation|
-|fmt/70|Drawing Interchange File Format (ASCII)|2.2|Because the asset numbers are similar or identical, implies most are extension only - warrants investigation|
-|fmt/71|Drawing Interchange File Format (ASCII)|2.5|Because the asset numbers are similar or identical, implies most are extension only - warrants investigation|
-|fmt/72|Drawing Interchange File Format (ASCII)|2.6|Because the asset numbers are similar or identical, implies most are extension only - warrants investigation|
-|fmt/73|Drawing Interchange File Format (ASCII)|R9|Because the asset numbers are similar or identical, implies most are extension only - warrants investigation|
-|fmt/76|Drawing Interchange File Format (ASCII)|R13|Because the asset numbers are similar or identical, implies most are extension only - warrants investigation|
-|fmt/80|Drawing Interchange File Format (Binary)|R10|Because the asset numbers are similar or identical, implies most are extension only - warrants investigation|
-|fmt/81|Drawing Interchange File Format (Binary)|R11/12|Because the asset numbers are similar or identical, implies most are extension only - warrants investigation|
-|fmt/82|Drawing Interchange File Format (Binary)|R13|Because the asset numbers are similar or identical, implies most are extension only - warrants investigation|
-|fmt/83|Drawing Interchange File Format (Binary)|R14|Because the asset numbers are similar or identical, implies most are extension only - warrants investigation|
-|fmt/84|Drawing Interchange File Format (Binary)|2000-2002|Because the asset numbers are similar or identical, implies most are extension only - warrants investigation|
-|fmt/85|Drawing Interchange File Format (Binary)|2004-2006|Because the asset numbers are similar or identical, implies most are extension only - warrants investigation|
 |fmt/91|Scalable Vector Graphics|1|<25/10/2012 may be alternative SVG version|
 |fmt/94|Virtual Reality Modeling Language|2|LOW: <11/06/2012 - name update|
 |fmt/95|Acrobat PDF/A - Portable Document Format|1a|LOW:  <15/07/2011 - name update|
@@ -192,7 +167,7 @@ Many recommendations reflect historic or current identification uncertainty:
 |fmt/335|Dreamweaver Lock File| | fmt/335 <11/06/2012 must be recharacterised due to the now-removed signature. Should be periodically recharacterised as now extension only|
 |fmt/353|Tagged Image File Format| |Before 27/10/2021 - could be TIFF subset|
 |fmt/367|ESRI World File Format| |fmt/367 should be periodically recharacterised as extension only|
-|fmt/373|FoxPro Database|2.x|Most are likely to be tentative so may benefit from recharacterisation, especiy if .dbf files explored in more detail|
+|fmt/373|FoxPro Database|2.x|Most are likely to be tentative so may benefit from recharacterisation, especially if .dbf files explored in more detail|
 |fmt/399|Stuffit X Archive File| |LOW: <27/02/2014 - name update|
 |fmt/400|Macromedia FreeHand MX|11|LOW: <19/07/2013 - name update|
 |fmt/416|Apple Core Audio Format|1|<19/07/2013 would have been extension only|
@@ -255,7 +230,6 @@ Many recommendations reflect historic or current identification uncertainty:
 |fmt/938|Python Script File| |fmt/938 should be periodically recharacterised as extension only, although are extremely unlikely to result in alternative outcome|
 |fmt/941|Back Up File| |fmt/941 should be periodically recharacterised as extension only, however these are unlikely to result in anything better if they are just .bak files|
 |fmt/949|WordPerfect|4.0/4.1/4.2|fmt/949 should be periodically recharacterised as extension only. It isn't currently possible to create a signature for this format|
-|fmt/950|MIME Email|1|New Preservica structure|
 |fmt/978|3DS Max| |<27/10/2021 could be alternative format subset|
 |fmt/984|Binary Property List| |<21/01/2020 may have a more specific outcome|
 |fmt/991|SHA256 File| |fmt/991 should be periodically recharacterised as extension only, however these are unlikely to result in anything better|
@@ -278,9 +252,9 @@ Many recommendations reflect historic or current identification uncertainty:
 |x-fmt/2|Microsoft Word for Macintosh Document|6|Deprecated as of v84 21/01/2016. Previously tentative (extension) ID only  - BUT care should be taken so that each file is only recharacterised once, not once per PUID.|
 |x-fmt/6|FoxPro Database|2|x-fmt/6 should be periodically recharacterised as extension only. .dbf has a clutch of formats without signature so may benefit from file format research|
 |x-fmt/7|FoxPro Database|2.5|x-fmt/7 should be periodically recharacterised as extension only. .dbf has a clutch of formats without signature so may benefit from file format research|
-|x-fmt/8|dBASE Database|II|Most are likely to be tentative so may benefit from recharacterisation, especiy if .dbf files explored in more detail|
+|x-fmt/8|dBASE Database|II|Most are likely to be tentative so may benefit from recharacterisation, especially if .dbf files explored in more detail|
 |x-fmt/9|dBASE Database|III|<06/12/2010 would have been extension only |
-|x-fmt/10|dBASE Database|IV|Most are likely to be tentative so may benefit from recharacterisation, especiy if .dbf files explored in more detail|
+|x-fmt/10|dBASE Database|IV|Most are likely to be tentative so may benefit from recharacterisation, especially if .dbf files explored in more detail|
 |x-fmt/12|Write for Windows Document|3|<21/03/2012 would have been extension only|
 |x-fmt/13|Tab-separated values| |x-fmt/13 should be periodically recharacterised as extension only, although unlikely to result in alternative outcome|
 |x-fmt/17|Microsoft Excel Template|97-2003|<17/09/2018 would have been extension only|
@@ -335,7 +309,7 @@ Many recommendations reflect historic or current identification uncertainty:
 |x-fmt/106|Microsoft Symbolic Link (SYLK) File| |<21/03/2012 would have been extension only|
 |x-fmt/107|AutoCAD Named Plot Style Table| |<06/12/2010 would have been extension only|
 |x-fmt/108|STL (Standard Tessellation Language) ASCII| |<21/03/2012 would have been extension only|
-|x-fmt/111|Plain Text File| |x-fmt/111  should be periodically recharacterised as extension only, however is ulikely to ID as anything other than plain text|
+|x-fmt/111|Plain Text File| |x-fmt/111  should be periodically recharacterised as extension only, however is unlikelyto ID as anything other than plain text|
 |x-fmt/113|Microsoft Visio Drawing|5|<11/06/2012 needs recharacterising as the signature has fundamenty changed|
 |x-fmt/114|Lotus 1-2-3 Worksheet|2|<15/07/2011 would have been extension only|
 |x-fmt/115|Lotus 1-2-3 Worksheet|3|<15/07/2011 would have been extension only|
@@ -437,7 +411,7 @@ Many recommendations reflect historic or current identification uncertainty:
 |x-fmt/266|GZIP Format| |fmt/1671, introduced in v105 is an alternative .z extension, so any extension-only x-fmt/266 from 26/09/2007 to 29/06/2022 should be recharacterised idey|
 |x-fmt/269|ZOO Compressed Archive| |<21/03/2012 would have been extension only|
 |x-fmt/270|OS/2 Bitmap|2|<15/07/2011 would have been extension only|
-|x-fmt/271|dBASE Database|III+|Most are likely to be tentative so may benefit from recharacterisation, especiy if .dbf files explored in more detail|
+|x-fmt/271|dBASE Database|III+|Most are likely to be tentative so may benefit from recharacterisation, especially if .dbf files explored in more detail|
 |x-fmt/272|dBASE Database|V|x-fmt/272 should be periodically recharacterised as extension only. .dbf has a clutch of formats without signature so may benefit from file format research|
 |x-fmt/273|Microsoft Word for MS-DOS Document|3|Deprecated as of v105 29/06/2022. Previously tentative (extension) ID only  - BUT care should be taken so that each file is only recharacterised once, not once per PUID.|
 |x-fmt/274|Microsoft Word for MS-DOS Document|1.x - 4.0|Before 21/03/2012 this would have been among the extension-only .doc identifications, so would advise recharacterising anything x-fmt/274 last identified before then|
