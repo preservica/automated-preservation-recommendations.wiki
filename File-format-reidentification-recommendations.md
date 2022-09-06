@@ -17,7 +17,7 @@ Many recommendations reflect historic or current identification uncertainty:
 |fmt/8|Tagged Image File Format|4|Deprecated|
 |fmt/9|Tagged Image File Format|5|Deprecated|
 |fmt/10|Tagged Image File Format|6|Deprecated|
-|fmt/11|Portable Network Graphics|1|Before 27/07/2016 - could be Animated PNG|
+|fmt/11|Portable Network Graphics|1|<27/07/2016 - could be Animated PNG|
 |fmt/13|Portable Network Graphics|1.2|<25/10/2012 are likely to have dual identification with fmt/11 and should be recharacterised|
 |fmt/14|Acrobat PDF 1.0 - Portable Document Format|1|<14/02/2022 Possibly a pdf subset such as PDF/A or PDF/X - new PDF/A ID variants were introduced v101|
 |fmt/15|Acrobat PDF 1.1 - Portable Document Format|1.1|<14/02/2022 Possibly a pdf subset such as PDF/A or PDF/X - new PDF/A ID variants were introduced v101|
@@ -28,14 +28,14 @@ Many recommendations reflect historic or current identification uncertainty:
 |fmt/20|Acrobat PDF 1.6 - Portable Document Format|1.6|<14/02/2022 Possibly a pdf subset such as PDF/A or PDF/X - new PDF/A ID variants were introduced v101|
 |fmt/37|Microsoft Word for Windows Document|1|It appears that almost  of the fmt/37 are likely to have been tentative, extension-only ID, so would recommend recharacterising, however this will most likely cover the same set of other doc file formats that never previously had signatures, e.g. Wordperf|
 |fmt/38|Microsoft Word for Windows Document|2|It appears that many of the fmt/38 are likely to have been tentative, extension-only ID, so would recommend recharacterising, however this will most likely cover the same set of other doc file formats that never previously had signatures, e.g. Wordperfect|
-|fmt/40|Microsoft Word Document|97-2003|x-fmt/43 used to be identified as fmt/40|
-|fmt/41|Raw JPEG Stream| |Before 27/10/2021 - could be JPEG subset|
+|fmt/40|Microsoft Word Document|97-2003|<17/12/2015 may benefit from recharacterisation due to the more specific format subsets (template, password protected) introduced in signature update 83|
+|fmt/41|Raw JPEG Stream| |<27/10/2021 - could be JPEG subset|
 |fmt/45|Rich Text Format|1.0-1.4|<15/07/2011 should be recharacterised as these may now identify as fmt/355|
 |fmt/46|Rich Text Format|1.1|Deprecated|
 |fmt/47|Rich Text Format|1.2|Deprecated|
 |fmt/48|Rich Text Format|1.3|Deprecated|
 |fmt/49|Rich Text Format|1.4|Deprecated|
-|fmt/50|Rich Text Format|1.5-1.6|Before 15/07/2011 - could be RTF 1.9|
+|fmt/50|Rich Text Format|1.5-1.6|<15/07/2011 - could be RTF 1.9|
 |fmt/51|Rich Text Format|1.6|Deprecated|
 |fmt/52|Rich Text Format|1.7|<15/07/2011 will now get a specific identification outcome|
 |fmt/53|Rich Text Format|1.8|<15/07/2011 will now get a specific identification outcome|
@@ -56,7 +56,7 @@ Many recommendations reflect historic or current identification uncertainty:
 |fmt/98|Hypertext Markup Language|3.2|<01/10/2020 may get a more specific identification outcome|
 |fmt/99|Hypertext Markup Language|4|<01/10/2020 should be recharacterised as these may get a more specific identification outcome|
 |fmt/100|Hypertext Markup Language|4.01|<01/10/2020 may get a more specific identification outcome|
-|fmt/101|Extensible Markup Language|1|Before 29/06/2022 - could be XML subset|
+|fmt/101|Extensible Markup Language|1|<29/06/2022 - could be XML subset|
 |fmt/102|Extensible Hypertext Markup Language|1|<01/10/2020 should be recharacterised as these may get a more specific identification outcome|
 |fmt/103|Extensible Hypertext Markup Language|1.1|<01/10/2020 should be recharacterised as these may get a more specific identification outcome|
 |fmt/111|OLE2 Compound Document Format| |<29/06/2022, however fmt/111 is a special case as it is one of the triggers for container ID. Theoretically it should be recharacterised with each container update that includes an OLE2 trigger, however scanning ole2 can potentiy be very intensive from a |
@@ -66,8 +66,8 @@ Many recommendations reflect historic or current identification uncertainty:
 |fmt/131|Advanced Systems Format| |<25/10/2012 could be alternative subset|
 |fmt/134|MPEG 1/2 Audio Layer 3| |<29/06/2022 should be recharacterised due to potential for unexpected ID clashes. It would be ideal if this could be limited to files that previously had multiple identification, and it may be worth limiting to those last identified with a range starting |
 |fmt/137|OpenDocument Spreadsheet|1|LOW: <01/12/2010 - name update|
-|fmt/141|Waveform Audio (PCMWAVEFORMAT)| |<18/02/2015 may be more specific WAV type. Before 21/03/2012 would have been extension only|
-|fmt/142|Waveform Audio (WAVEFORMATEX)| |<01/10/2020 should be recharacterised as may now have a more specific identification outcome. Before 28/08/2012 there is a chance that this will instead be fmt/143|
+|fmt/141|Waveform Audio (PCMWAVEFORMAT)| |<18/02/2015 may be more specific WAV type. <21/03/2012 would have been extension only|
+|fmt/142|Waveform Audio (WAVEFORMATEX)| |<01/10/2020 should be recharacterised as may now have a more specific identification outcome. <28/08/2012 there is a chance that this will instead be fmt/143|
 |fmt/143|Waveform Audio (WAVEFORMATEXTENSIBLE)| |<18/02/2015 should be recharacterised as may now have a more specific identification outcome|
 |fmt/144|Acrobat PDF/X - Portable Document Format - Exchange 1:1999| |<28/08/2012 would have been extension only. <22/10/2009 - name update|
 |fmt/145|Acrobat PDF/X - Portable Document Format - Exchange 1:2001| |<28/08/2012 would have been extension only. <22/10/2009 - name update|
@@ -107,7 +107,7 @@ Many recommendations reflect historic or current identification uncertainty:
 |fmt/189|Microsoft Office Open XML|2007 onwards|fmt/189 is a special case as it is one of the triggers for container ID. Theoretically it should be recharacterised with each container update that includes a OOXML trigger.|
 |fmt/190|Adobe FrameMaker Document|5|<19/07/2013 would have been extension only. <11/06/2012 - name update|
 |fmt/192|Kodak Digital Camera Raw Image File| |<25/07/2017 would have been extension only|
-|fmt/193|Digital Moving Picture Exchange Bitmap|1|There are now 11 formats that have a dpx extension but fmt/193 was the first. Any fmt/193 last identified before 19/07/2013 should be recharacterised as these would previously have been extension-only and may now get a signature-based identification|
+|fmt/193|Digital Moving Picture Exchange Bitmap|1|There are now 11 formats that have a dpx extension but fmt/193 was the first. Any fmt/193 last identified <19/07/2013 should be recharacterised as these would previously have been extension-only and may now get a signature-based identification|
 |fmt/194|FileMaker Pro Database|7+|<11/06/2012 would have been extension only. <25/07/2017 name update|
 |fmt/196|Adobe InDesign Document|CS|<28/08/2013 would have been extension only. <19/07/2013 - name update|
 |fmt/197|InstallShield Compiled Rules File| |<27/10/2021 would have been extension only|
@@ -165,7 +165,7 @@ Many recommendations reflect historic or current identification uncertainty:
 |fmt/289|WARC| |<01/10/2020 are likely to get a more specific identification outcome|
 |fmt/325|EndNote Library|44805|LOW: <29/06/2022 name update|
 |fmt/335|Dreamweaver Lock File| | fmt/335 <11/06/2012 must be recharacterised due to the now-removed signature. Should be periodically recharacterised as now extension only|
-|fmt/353|Tagged Image File Format| |Before 27/10/2021 - could be TIFF subset|
+|fmt/353|Tagged Image File Format| |<27/10/2021 - could be TIFF subset|
 |fmt/367|ESRI World File Format| |fmt/367 should be periodically recharacterised as extension only|
 |fmt/373|FoxPro Database|2.x|Most are likely to be tentative so may benefit from recharacterisation, especially if .dbf files explored in more detail|
 |fmt/399|Stuffit X Archive File| |LOW: <27/02/2014 - name update|
@@ -340,7 +340,7 @@ Many recommendations reflect historic or current identification uncertainty:
 |x-fmt/155|AutoCAD Film Roll| |x-fmt/155 should be periodically recharacterised as extension only. .flm may benefit from file format research|
 |x-fmt/156|Ventura Publisher| | x-fmt/156 should be periodically recharacterised as extension only.  .gen may benefit from file format research|
 |x-fmt/157|Interchange File| |<17/09/2018 could be a more specific subset|
-|x-fmt/157|Interchange File| |Before 04/01/2012 - could be an IFF subset|
+|x-fmt/157|Interchange File| |<04/01/2012 - could be an IFF subset|
 |x-fmt/159|GEM Image| |<06/12/2010 would have been extension only|
 |x-fmt/160|Java Servlet Page| |x-fmt/160 should be periodically recharacterised as extension only|
 |x-fmt/161|MacPaint Image|1|<01/10/2020 would have been extension only|
@@ -414,9 +414,9 @@ Many recommendations reflect historic or current identification uncertainty:
 |x-fmt/271|dBASE Database|III+|Most are likely to be tentative so may benefit from recharacterisation, especially if .dbf files explored in more detail|
 |x-fmt/272|dBASE Database|V|x-fmt/272 should be periodically recharacterised as extension only. .dbf has a clutch of formats without signature so may benefit from file format research|
 |x-fmt/273|Microsoft Word for MS-DOS Document|3|Deprecated as of v105 29/06/2022. Previously tentative (extension) ID only  - BUT care should be taken so that each file is only recharacterised once, not once per PUID.|
-|x-fmt/274|Microsoft Word for MS-DOS Document|1.x - 4.0|Before 21/03/2012 this would have been among the extension-only .doc identifications, so would advise recharacterising anything x-fmt/274 last identified before then|
-|x-fmt/275|Microsoft Word for MS-DOS Document|5.0 - 5.4|Before 21/03/2012 this would have been among the extension-only .doc identifications, so would advise recharacterising anything x-fmt/275 last identified before then|
-|x-fmt/276|Microsoft Word for MS-DOS Document|5.5|Before 21/03/2012 this would have been among the extension-only .doc identifications, so would advise recharacterising anything x-fmt/276 last identified before then|
+|x-fmt/274|Microsoft Word for MS-DOS Document|1.x - 4.0|<21/03/2012 this would have been among the extension-only .doc identifications, so would advise recharacterising anything x-fmt/274 last identified <then|
+|x-fmt/275|Microsoft Word for MS-DOS Document|5.0 - 5.4|<21/03/2012 this would have been among the extension-only .doc identifications, so would advise recharacterising anything x-fmt/275 last identified <then|
+|x-fmt/276|Microsoft Word for MS-DOS Document|5.5|<21/03/2012 this would have been among the extension-only .doc identifications, so would advise recharacterising anything x-fmt/276 last identified <then|
 |x-fmt/279|MPEG 1/2 Audio Layer 3 Streaming| |x-fmt/279 should be periodically recharacterised as extension only, but is unlikely to ID as anything else.|
 |x-fmt/281|Extensible Stylesheet Language| |x-fmt/281 should be periodically recharacterised as extension only although this is highly unlikely to result in any changes|
 |x-fmt/282|8-bit ANSI Text| |x-fmt/282 should be periodically recharacterised as extension only. .ans may benefit from file format research|
@@ -471,11 +471,11 @@ Many recommendations reflect historic or current identification uncertainty:
 |x-fmt/380|dBASE for Windows database|5|x-fmt/380 should be periodically recharacterised as extension only. .dbf has a clutch of formats without signature so may benefit from file format research|
 |x-fmt/381|Dia Graphics Format| |x-fmt/381 should be periodically recharacterised as extension only. May benefit from file format research|
 |x-fmt/384|Quicktime| |<17/12/2015 could be a more specific identification outcome as ProRes or MPEG4 (from 23/09/2014)|
-|x-fmt/385|MPEG-1 Program Stream| |<23/09/2014 should be recharacterised as they may be fmt/425, or before 17/07/2014 as they may be x-fmt/386|
-|x-fmt/386|MPEG-2 Program Stream| |<23/09/2014 should be recharacterised as they may be fmt/425, or before 17/07/2014 as they may clash with x-fmt/385|
-|x-fmt/387|Exchangeable Image File Format (Uncompressed)|2.2|Before 25/07/2017 - very sm possibility of alternative TIFF subset|
-|x-fmt/388|Exchangeable Image File Format (Uncompressed)|2.1|Before 25/07/2017 - very sm possibility of alternative TIFF subset|
-|x-fmt/392|JP2 (JPEG 2000 part 1)| |Before 28/08/2012 - could be other format in JPEG 2000 family|
+|x-fmt/385|MPEG-1 Program Stream| |<23/09/2014 should be recharacterised as they may be fmt/425, or <17/07/2014 as they may be x-fmt/386|
+|x-fmt/386|MPEG-2 Program Stream| |<23/09/2014 should be recharacterised as they may be fmt/425, or <17/07/2014 as they may clash with x-fmt/385|
+|x-fmt/387|Exchangeable Image File Format (Uncompressed)|2.2|<25/07/2017 - very sm possibility of alternative TIFF subset|
+|x-fmt/388|Exchangeable Image File Format (Uncompressed)|2.1|<25/07/2017 - very sm possibility of alternative TIFF subset|
+|x-fmt/392|JP2 (JPEG 2000 part 1)| |<28/08/2012 - could be other format in JPEG 2000 family|
 |x-fmt/399|Exchangeable Image File Format (Uncompressed)|2|<25/07/2017 may get a more specific identification outcome as an alternative TIFF derivative|
 |x-fmt/400|StarOffice Writer|5.x|<17/12/2015 would have been extension only|
 |x-fmt/402|StarOffice Draw|5.2|Deprecated|
