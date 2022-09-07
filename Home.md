@@ -4,4 +4,4 @@ This wiki will serve as a home to publicly available preservation recommendation
 
 The first set of recommendations relate to file format identification, specifically based on the PRONOM file format registry. More information can be found on the dedicated page, including a [File-format-reidentification-recommendations](File-format-reidentification-recommendations).
 
-Since these initial recommendations are based on a set of historic analyses of PRONOM data, and in support of a 'lightning talk' at iPres 2022, a further page details some interesting facets of the data, uncovered while building up a set of file format profiles.
+Since these initial recommendations are based on a set of historic analyses of PRONOM data, and in support of a 'lightning talk' at iPres 2022, a further page to be published shortly will detail some interesting facets of the data, uncovered while building up a set of file format profiles.
