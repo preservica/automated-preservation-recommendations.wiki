@@ -1,3 +1,5 @@
+# x-fmt/366 - The Disappearing PUID
+
 ## PUIDs
 
 PRONOM Unique Identifiers (PUIDs) are supposed to be persistent, and are created in a sequential order. An historic quirk means that file format PUIDs either follow an 'fmt/xxx' or an 'x-fmt/xxx' form, where xxx represents a numeric value.
