@@ -18,10 +18,10 @@ Some notes about the data:
 |fmt/3|Graphics Interchange Format|87a|LOW: <01/05/2013 - name update|
 |fmt/4|Graphics Interchange Format|89a|LOW: <01/05/2013 - name update|
 |fmt/6|Waveform Audio| |<27/09/2016 should be recharacterised as may now have a more specific identification outcome|
-|fmt/7|Tagged Image File Format|3|Deprecated|
-|fmt/8|Tagged Image File Format|4|Deprecated|
-|fmt/9|Tagged Image File Format|5|Deprecated|
-|fmt/10|Tagged Image File Format|6|Deprecated|
+|fmt/7|Tagged Image File Format|3|Deprecated as of update v51 - 15/07/2011|
+|fmt/8|Tagged Image File Format|4|Deprecated as of update v51 - 15/07/2011|
+|fmt/9|Tagged Image File Format|5|Deprecated as of update v51 - 15/07/2011|
+|fmt/10|Tagged Image File Format|6|Deprecated as of update v51 - 15/07/2011|
 |fmt/11|Portable Network Graphics|1|<27/07/2016 - could be Animated PNG|
 |fmt/13|Portable Network Graphics|1.2|<25/10/2012 are likely to have dual identification with fmt/11 and should be recharacterised|
 |fmt/14|Acrobat PDF 1.0 - Portable Document Format|1|<14/02/2022 Possibly a pdf subset such as PDF/A or PDF/X - new PDF/A ID variants were introduced v101|
@@ -36,12 +36,12 @@ Some notes about the data:
 |fmt/40|Microsoft Word Document|97-2003|<17/12/2015 may benefit from recharacterisation due to the more specific format subsets (template, password protected) introduced in signature update 83|
 |fmt/41|Raw JPEG Stream| |<27/10/2021 - could be JPEG subset|
 |fmt/45|Rich Text Format|1.0-1.4|<15/07/2011 should be recharacterised as these may now identify as fmt/355|
-|fmt/46|Rich Text Format|1.1|Deprecated|
-|fmt/47|Rich Text Format|1.2|Deprecated|
-|fmt/48|Rich Text Format|1.3|Deprecated|
-|fmt/49|Rich Text Format|1.4|Deprecated|
+|fmt/46|Rich Text Format|1.1|Deprecated as of update v65 - 25/10/2012|
+|fmt/47|Rich Text Format|1.2|Deprecated as of update v65 - 25/10/2012|
+|fmt/48|Rich Text Format|1.3|Deprecated as of update v65 - 25/10/2012|
+|fmt/49|Rich Text Format|1.4|Deprecated as of update v65 - 25/10/2012|
 |fmt/50|Rich Text Format|1.5-1.6|<15/07/2011 - could be RTF 1.9|
-|fmt/51|Rich Text Format|1.6|Deprecated|
+|fmt/51|Rich Text Format|1.6|Deprecated as of update v65 - 25/10/2012|
 |fmt/52|Rich Text Format|1.7|<15/07/2011 will now get a specific identification outcome|
 |fmt/53|Rich Text Format|1.8|<15/07/2011 will now get a specific identification outcome|
 |fmt/55|Microsoft Excel 2.x Worksheet (xls)|2|LOW: <19/07/2013 - name update|
@@ -89,26 +89,22 @@ Some notes about the data:
 |fmt/160|TeX/LaTeX Device Independent Document| |<21/03/2012 would have been extension only. name update|
 |fmt/162|Microsoft Multiplan|4|fmt/162 should be periodically recharacterised as extension only. May benefit from file format research|
 |fmt/163|Microsoft Works Word Processor 1-3 for DOS and 2 for Windows| |<18/12/2012 would have been extension only. name update|
-|fmt/164|Microsoft Works Word Processor for DOS|1.12|Deprecated|
-|fmt/165|Microsoft Works Word Processor for DOS|2|Deprecated|
-|fmt/166|Microsoft Works Spreadsheet|44682|<28/08/2012 would have been extension only. name update|
-|fmt/167|Microsoft Works Spreadsheet for DOS|1.12|Deprecated|
-|fmt/168|Microsoft Works Spreadsheet for DOS|2|Deprecated|
-|fmt/172|Microsoft Excel for Macintosh|3|Deprecated|
-|fmt/172|Microsoft Excel for Macintosh|3|High: deprecated as of Signature update 84 - 21/01/2016|
-|fmt/173|Microsoft Excel for Macintosh|4|Deprecated|
-|fmt/173|Microsoft Excel for Macintosh|4|High: deprecated as of Signature update 84 - 21/01/2016|
-|fmt/174|Microsoft Excel for Macintosh|98|Deprecated|
-|fmt/174|Microsoft Excel for Macintosh|98|High: deprecated as of Signature update 84 - 21/01/2016|
+|fmt/164|Microsoft Works Word Processor for DOS|1.12|Deprecated as of update v66 - 18/12/2012|
+|fmt/165|Microsoft Works Word Processor for DOS|2|Deprecated as of update v66 - 18/12/2012|
+|fmt/166|Microsoft Works Spreadsheet|1-5|<28/08/2012 would have been extension only. name update|
+|fmt/167|Microsoft Works Spreadsheet for DOS|1.12|Deprecated as of update v84 - 21/01/2016|
+|fmt/168|Microsoft Works Spreadsheet for DOS|2|Deprecated as of update v84 - 21/01/2016|
+|fmt/172|Microsoft Excel for Macintosh|3|Deprecated as of update v84 - 21/01/2016|
+|fmt/173|Microsoft Excel for Macintosh|4|Deprecated as of update v84 - 21/01/2016|
+|fmt/174|Microsoft Excel for Macintosh|98|Deprecated as of update v84 - 21/01/2016|
 |fmt/175|Microsoft Excel for Macintosh|2001|fmt/175 should be periodically recharacterised as extension only|
 |fmt/176|Microsoft Excel for Macintosh|2002|fmt/176 should be periodically recharacterised as extension only|
 |fmt/177|Microsoft Excel for Macintosh|2004|fmt/177 should be periodically recharacterised as extension only|
-|fmt/178|Microsoft Excel for Macintosh|X|Deprecated|
-|fmt/178|Microsoft Excel for Macintosh|X|High: deprecated as of Signature update 84 - 21/01/2016|
+|fmt/178|Microsoft Excel for Macintosh|X|Deprecated as of update v84 - 21/01/2016|
 |fmt/179|Microsoft PowerPoint for Macintosh|4|fmt/179 should be periodically recharacterised as extension only|
-|fmt/180|Microsoft PowerPoint for Macintosh|98|Deprecated as of v84 21/01/2016. Previously tentative (extension) ID only  - BUT care should be taken so that each file is only recharacterised once, not once per PUID.|
+|fmt/180|Microsoft PowerPoint for Macintosh|98|Deprecated as of update v84 - 21/01/2016|
 |fmt/181|Microsoft PowerPoint for Macintosh|2001|fmt/181 should be periodically recharacterised as extension only|
-|fmt/182|Microsoft PowerPoint for Macintosh|X|Deprecated as of v84 21/01/2016. Previously tentative (extension) ID only  - BUT care should be taken so that each file is only recharacterised once, not once per PUID.|
+|fmt/182|Microsoft PowerPoint for Macintosh|X|Deprecated as of update v84 - 21/01/2016|
 |fmt/189|Microsoft Office Open XML|2007 onwards|fmt/189 is a special case as it is one of the triggers for container ID. Theoretically it should be recharacterised with each container update that includes a OOXML trigger.|
 |fmt/190|Adobe FrameMaker Document|5|<19/07/2013 would have been extension only. <11/06/2012 - name update|
 |fmt/192|Kodak Digital Camera Raw Image File| |<25/07/2017 would have been extension only|
@@ -132,36 +128,36 @@ Some notes about the data:
 |fmt/215|Microsoft Powerpoint for Windows|2007 onwards|<01/05/2013 - could be Office Theme instead|
 |fmt/217|PaintShop Pro Browser Cache File| |<20/05/2011 would have been extension only|
 |fmt/218|Microsoft FrontPage| |fmt/218 should be periodically recharacterised as extension only. There's a strong chance that these files have nothing to do with MS FrontPage|
-|fmt/220|Microsoft Works Spreadsheet for Windows|2|Deprecated|
-|fmt/221|Microsoft Works Word Processor for Windows|2|Deprecated|
-|fmt/227|Microsoft Works Spreadsheet for Windows|2.0a|Deprecated|
-|fmt/228|Microsoft Works Spreadsheet for Windows|3|Deprecated|
-|fmt/229|Microsoft Works Spreadsheet for Windows|3.0a|Deprecated|
-|fmt/230|Microsoft Works Spreadsheet for Windows|3.0b|Deprecated|
-|fmt/231|Microsoft Works Spreadsheet for Windows|4|Deprecated|
-|fmt/232|Microsoft Works Word Processor for Windows|2.0a|Deprecated|
+|fmt/220|Microsoft Works Spreadsheet for Windows|2|Deprecated as of update v84 - 21/01/2016|
+|fmt/221|Microsoft Works Word Processor for Windows|2|Deprecated as of update v66 - 18/12/2012|
+|fmt/227|Microsoft Works Spreadsheet for Windows|2.0a|Deprecated as of update v84 - 21/01/2016|
+|fmt/228|Microsoft Works Spreadsheet for Windows|3|Deprecated as of update v84 - 21/01/2016|
+|fmt/229|Microsoft Works Spreadsheet for Windows|3.0a|Deprecated as of update v84 - 21/01/2016|
+|fmt/230|Microsoft Works Spreadsheet for Windows|3.0b|Deprecated as of update v84 - 21/01/2016|
+|fmt/231|Microsoft Works Spreadsheet for Windows|4|Deprecated as of update v84 - 21/01/2016|
+|fmt/232|Microsoft Works Word Processor for Windows|2.0a|Deprecated as of update v66 - 18/12/2012|
 |fmt/233|Microsoft Works Word Processor 3-4 for Windows| |<18/12/2012 would have been extension only. <11/06/2012 - name update|
-|fmt/234|Microsoft Works Word Processor for Windows|3.0a|Deprecated|
-|fmt/235|Microsoft Works Word Processor for Windows|3.0b|Deprecated|
-|fmt/236|Microsoft Works Word Processor for Windows|4|Deprecated|
+|fmt/234|Microsoft Works Word Processor for Windows|3.0a|Deprecated as of update v66 - 18/12/2012|
+|fmt/235|Microsoft Works Word Processor for Windows|3.0b|Deprecated as of update v66 - 18/12/2012|
+|fmt/236|Microsoft Works Word Processor for Windows|4|Deprecated as of update v66 - 18/12/2012|
 |fmt/240|Microsoft Office Binder File for Windows|97-2000|<27/07/2016 would have been extension only. name update|
 |fmt/244|Keyhole Markup Language (XML)| |<04/01/2012 would have been extension only. <01/02/2010 - name update|
-|fmt/247|Microsoft Works Spreadsheet for Windows|4.0a|Deprecated|
-|fmt/248|Microsoft Works Word Processor Windows|4.0a|Deprecated|
-|fmt/250|Microsoft Works Spreadsheet for Windows|4.5|Deprecated|
-|fmt/251|Microsoft Works Word Processor Windows|4.5|Deprecated|
-|fmt/253|Microsoft Works Spreadsheet for Windows|4.5a|Deprecated|
-|fmt/254|Microsoft Works Word Processor Windows|4.5a|Deprecated|
-|fmt/257|Microsoft Works Spreadsheet for Windows|2000|Deprecated|
+|fmt/247|Microsoft Works Spreadsheet for Windows|4.0a|Deprecated as of update v84 - 21/01/2016|
+|fmt/248|Microsoft Works Word Processor Windows|4.0a|Deprecated as of update v66 - 18/12/2012|
+|fmt/250|Microsoft Works Spreadsheet for Windows|4.5|Deprecated as of update v84 - 21/01/2016|
+|fmt/251|Microsoft Works Word Processor Windows|4.5|Deprecated as of update v66 - 18/12/2012|
+|fmt/253|Microsoft Works Spreadsheet for Windows|4.5a|Deprecated as of update v84 - 21/01/2016|
+|fmt/254|Microsoft Works Word Processor Windows|4.5a|Deprecated as of update v66 - 18/12/2012|
+|fmt/257|Microsoft Works Spreadsheet for Windows|2000|Deprecated as of update v84 - 21/01/2016|
 |fmt/258|Microsoft Works Word Processor 5-6| |<18/12/2012 would have been extension only. <11/06/2012 - name update|
 |fmt/259|Microsoft Works Database for DOS|3|fmt/259 should be periodically recharacterised as extension only.|
-|fmt/262|Microsoft Works Spreadsheet for DOS|3|Deprecated|
-|fmt/263|Microsoft Works Spreadsheet for DOS|3a|Deprecated|
-|fmt/264|Microsoft Works Spreadsheet for DOS|3b|Deprecated|
-|fmt/265|Microsoft Works Word Processor DOS|3|Deprecated|
-|fmt/266|Microsoft Works Word Processor DOS|3a|Deprecated|
-|fmt/267|Microsoft Works Word Processor DOS|3b|Deprecated|
-|fmt/272|Microsoft Works Word Processor Macintosh|3|fmt/272 should be periodically recharacterised as extension only.|
+|fmt/262|Microsoft Works Spreadsheet for DOS|3|Deprecated as of update v84 - 21/01/2016|
+|fmt/263|Microsoft Works Spreadsheet for DOS|3a|Deprecated as of update v84 - 21/01/2016|
+|fmt/264|Microsoft Works Spreadsheet for DOS|3b|Deprecated as of update v84 - 21/01/2016|
+|fmt/265|Microsoft Works Word Processor DOS|3|Deprecated as of update v66 - 18/12/2012|
+|fmt/266|Microsoft Works Word Processor DOS|3a|Deprecated as of update v66 - 18/12/2012|
+|fmt/267|Microsoft Works Word Processor DOS|3b|Deprecated as of update v66 - 18/12/2012|
+|fmt/272|Microsoft Works Word Processor Macintosh|3|fmt/272 should be periodically recharacterised as extension only|
 |fmt/273|Microsoft Works Word Processor Macintosh|4|fmt/273 should be periodically recharacterised as extension only|
 |fmt/274|SPSS Output File (spv)| |<27/02/2014 would have been extension only|
 |fmt/276|Acrobat PDF 1.7 - Portable Document Format|1.7|<14/02/2022 Possibly a pdf subset such as PDF/A or PDF/X - new PDF/A ID variants were introduced v101|
@@ -190,18 +186,11 @@ Some notes about the data:
 |fmt/470|Asymetrix Toolbook File| |<29/06/2022 may get a more specific identification outcome|
 |fmt/471|Hypertext Markup Language|5|<01/10/2020 should be recharacterised as these may get a more specific identification outcome|
 |fmt/483|ePub format| |<01/05/2013 would have been extension only|
-|fmt/489|Acrobat PDF/X - Portable Document Format - Exchange PDF/X-4p| |LOW: the similarity in numbers suggests extension-only ID so could warrant re-identification, but if these are PDFs then they should ID as pdf 1.* as minimum|
-|fmt/490|Acrobat PDF/X - Portable Document Format - Exchange PDF/X-5g| |LOW: the similarity in numbers suggests extension-only ID so could warrant re-identification, but if these are PDFs then they should ID as pdf 1.* as minimum|
-|fmt/491|Acrobat PDF/X - Portable Document Format - Exchange PDF/X-5pg| |LOW: the similarity in numbers suggests extension-only ID so could warrant re-identification, but if these are PDFs then they should ID as pdf 1.* as minimum|
-|fmt/492|Acrobat PDF/X - Portable Document Format - Exchange PDF/X-5n| |LOW: the similarity in numbers suggests extension-only ID so could warrant re-identification, but if these are PDFs then they should ID as pdf 1.* as minimum|
 |fmt/497|Wireless Bitmap| |fmt/497 Should be periodically recharacterised as extension only, however this is unlikely to get a new identification outcome|
 |fmt/503|AppleDouble Resource Fork|2|LOW: <27/09/2016 - name update|
 |fmt/527|Broadcast WAVE|2 Generic|<18/02/2015 must be recharacterised as these will now have a non-generic identification|
 |fmt/551|Adobe InDesign Document|CS5|<10/03/2022 could be version 5.5 instead|
 |fmt/585|MPEG-2 Transport Stream| |LOW: <17/07/2014 - name update|
-|fmt/601|Statistical Analysis System Catalogue XPT (Windows)|9.1|Because the asset numbers for fmt/601, fmt/602, fmt/604 are identical, suggests extension only outcome. likely needs research into .xpt|
-|fmt/602|Statistical Analysis System Catalogue XPT (Unix)|9.1|Because the asset numbers for fmt/601, fmt/602, fmt/604 are identical, suggests extension only outcome. likely needs research into .xpt|
-|fmt/604|Statistical Analysis System Data XPT (Unix)|9.1|Because the asset numbers for fmt/601, fmt/602, fmt/604 are identical, suggests extension only outcome. likely needs research into .xpt|
 |fmt/609|Microsoft Word (Generic)|6.0-2003|<17/12/2015 may be more specific format subsets (template, password protected) introduced in signature update 83|
 |fmt/639|Stuffit Archive File|5|LOW: <27/10/2021 - name update|
 |fmt/646|Apple iWork Keynote|9|<17/09/2018 may have had issue identifying due to erroneous whitespace so could have been extension only|
@@ -233,7 +222,7 @@ Some notes about the data:
 |fmt/886|HTML Components| |fmt/886 should be periodically recharacterised as extension only, but unlikely to result in new identification.|
 |fmt/904|Bluetooth Snoop Packet Capture| |fmt/904 should be periodically recharacterised as extension only|
 |fmt/938|Python Script File| |fmt/938 should be periodically recharacterised as extension only, although are extremely unlikely to result in alternative outcome|
-|fmt/941|Back Up File| |fmt/941 should be periodically recharacterised as extension only, however these are unlikely to result in anything better if they are just .bak files|
+|fmt/941|Back Up File| |fmt/941 should be periodically recharacterised as extension only|
 |fmt/949|WordPerfect|4.0/4.1/4.2|fmt/949 should be periodically recharacterised as extension only. It isn't currently possible to create a signature for this format|
 |fmt/978|3DS Max| |<27/10/2021 could be alternative format subset|
 |fmt/984|Binary Property List| |<21/01/2020 may have a more specific outcome|
@@ -245,13 +234,13 @@ Some notes about the data:
 |fmt/1089|VBScript (VBS) File| |fmt/1089 should be periodically recharacterised as extension only, although are extremely unlikely to result in alternative outcome|
 |fmt/1119|Jupyter Python Notebook| |fmt/1119 should be periodically recharacterised as extension only, but unlikely to result in new identification.|
 |fmt/1149|Markdown| |fmt/1149 should be periodically recharacterised as extension only, although are extremely unlikely to result in alternative outcome|
-|fmt/1218|SubRip Subtitle File| |fmt/1218 should be periodically recharacterised as extension only.|
-|fmt/1229|Sibelius Sound Set Definition| |fmt/1229 should be periodically recharacterised as extension only.|
+|fmt/1218|SubRip Subtitle File| |fmt/1218 should be periodically recharacterised as extension only|
+|fmt/1229|Sibelius Sound Set Definition| |fmt/1229 should be periodically recharacterised as extension only|
 |fmt/1253|ESRI Code Page File| |fmt/1253 should be periodically recharacterised as extension only|
 |fmt/1257|AutoCAD Temporary File| |fmt/1257 should be periodically recharacterised as extension only, however is unlikely to ID as anything else|
 |fmt/1369|Error File| |fmt/1369 should be periodically recharacterised as extension only, but unlikely to result in new identification.|
 |fmt/1423|HP TRIM Outlook Saved Message File| |fmt/1423 should be periodically recharacterised as extension only|
-|fmt/1427|MacDraw|II|signature currently overlaps with x-fmt/80 and correction is needed.|
+|fmt/1427|MacDraw|II|signature currently overlaps with x-fmt/80 and correction is needed|
 |fmt/1600|#N/A| |This extension-only entry is too specific. .dat should have a more generic PUID and a request has been made to the PRONOM team|
 |x-fmt/1|Microsoft Word for Macintosh Document|3|<15/07/2011 would have been extension only. Name update|
 |x-fmt/2|Microsoft Word for Macintosh Document|6|Deprecated as of v84 21/01/2016. Previously tentative (extension) ID only  - BUT care should be taken so that each file is only recharacterised once, not once per PUID.|
@@ -315,7 +304,7 @@ Some notes about the data:
 |x-fmt/107|AutoCAD Named Plot Style Table| |<06/12/2010 would have been extension only|
 |x-fmt/108|STL (Standard Tessellation Language) ASCII| |<21/03/2012 would have been extension only|
 |x-fmt/111|Plain Text File| |x-fmt/111  should be periodically recharacterised as extension only, however is unlikelyto ID as anything other than plain text|
-|x-fmt/113|Microsoft Visio Drawing|5|<11/06/2012 needs recharacterising as the signature has fundamenty changed|
+|x-fmt/113|Microsoft Visio Drawing|5|<11/06/2012 needs recharacterising as the signature has fundamentally changed|
 |x-fmt/114|Lotus 1-2-3 Worksheet|2|<15/07/2011 would have been extension only|
 |x-fmt/115|Lotus 1-2-3 Worksheet|3|<15/07/2011 would have been extension only|
 |x-fmt/116|Lotus 1-2-3 Worksheet|44685|<15/07/2011 would have been extension only. <25/10/2012 name update|
@@ -327,7 +316,7 @@ Some notes about the data:
 |x-fmt/122|Quattro Pro Spreadsheet for DOS|5|<28/08/2012 would have been extension only. <21/01/2016 name update|
 |x-fmt/125|Microsoft Excel Toolbar| |x-fmt/125 should be periodically recharacterised as extension only. .xlb may benefit from file format research|
 |x-fmt/128|Microsoft Excel Workspace| |x-fmt/128 should be periodically recharacterised as extension only.|
-|x-fmt/129|Microsoft Word for Macintosh Document|X|Deprecated as of v84 21/01/2016. Previously tentative (extension) ID only  - BUT care should be taken so that each file is only recharacterised once, not once per PUID.|
+|x-fmt/129|Microsoft Word for Macintosh Document|X|Deprecated as of update v84 - 21/01/2016|
 |x-fmt/131|Stationery for Mac OS X| |This is tentative (extension) ID - BUT care should be taken so that each file is only recharacterised once, not once per PUID|
 |x-fmt/132|Speller Custom Dictionary| | x-fmt/132 should be periodically recharacterised as extension only. .dlc may benefit from file format research|
 |x-fmt/133|Speller Exclude Dictionary| | x-fmt/133 should be periodically recharacterised as extension only. .dic may benefit from file format research|
@@ -359,8 +348,8 @@ Some notes about the data:
 |x-fmt/182|QuarkXPress Data File| |<27/10/2021 may have a more specific outcome|
 |x-fmt/183|RealAudio Metafile| |<16/01/2009 would have been extension only|
 |x-fmt/184|Sun Raster Image| |<21/03/2012 would have been extension only|
-|x-fmt/185|Raw Bitmap| |x-fmt/185 should be periodically recharacterised as extension only. |
-|x-fmt/186|Silicon Graphics RGB File| |Deprecated|
+|x-fmt/185|Raw Bitmap| |x-fmt/185 should be periodically recharacterised as extension only|
+|x-fmt/186|Silicon Graphics RGB File| |Deprecated as of update v84 - 21/01/2016|
 |x-fmt/189|SDSC Image Tool Run-Length Encoded Bitmap| |x-fmt/189 should be periodically recharacterised as extension only. .rle may benefit from file format research|
 |x-fmt/193|Unisys (Sperry) System Data File| |x-fmt/193 should be periodically recharacterised as extension only. .sdf may benefit from file format research|
 |x-fmt/194|IRIS Graphics| |Deprecated|
