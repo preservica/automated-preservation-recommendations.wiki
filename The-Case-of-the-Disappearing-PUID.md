@@ -1,4 +1,4 @@
-# x-fmt/366 - The Disappearing PUID
+# The Case of the Disappearing PUID - x-fmt/366
 
 ## PUIDs
 
