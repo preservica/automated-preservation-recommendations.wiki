@@ -64,10 +64,10 @@ Some notes about the data:
 |fmt/101|Extensible Markup Language|1|<29/06/2022 - could be XML subset|
 |fmt/102|Extensible Hypertext Markup Language|1|<01/10/2020 should be recharacterised as these may get a more specific identification outcome|
 |fmt/103|Extensible Hypertext Markup Language|1.1|<01/10/2020 should be recharacterised as these may get a more specific identification outcome|
-|fmt/111|OLE2 Compound Document Format| |<29/06/2022, however fmt/111 is a special case as it is one of the triggers for container ID. Theoretically it should be recharacterised with each container update that includes an OLE2 trigger, however scanning ole2 can potentially be very intensive from a |
-|fmt/122|Encapsulated PostScript File Format|1.2|<19/07/2013 may have a more specific outcome |
-|fmt/123|Encapsulated PostScript File Format|2|<19/07/2013 may have a more specific outcome |
-|fmt/124|Encapsulated PostScript File Format|3|<19/07/2013 may have a more specific outcome |
+|fmt/111|OLE2 Compound Document Format| |<29/06/2022, however fmt/111 is a special case as it is one of the triggers for container ID. Theoretically it should be recharacterised with each container update that includes an OLE2 trigger, however scanning ole2 can potentially be very intensive from a processing perspective so it may be beneficial to target recharacterisation here very carefully|
+|fmt/122|Encapsulated PostScript File Format|1.2|<19/07/2013 may have a more specific outcome|
+|fmt/123|Encapsulated PostScript File Format|2|<19/07/2013 may have a more specific outcome|
+|fmt/124|Encapsulated PostScript File Format|3|<19/07/2013 may have a more specific outcome|
 |fmt/131|Advanced Systems Format| |<25/10/2012 could be alternative subset|
 |fmt/134|MPEG 1/2 Audio Layer 3| |<29/06/2022 should be recharacterised due to potential for unexpected ID clashes. It would be ideal if this could be limited to files that previously had multiple identification, and it may be worth limiting to those last identified with a range starting |
 |fmt/137|OpenDocument Spreadsheet|1|LOW: <01/12/2010 - name update|
@@ -399,7 +399,7 @@ Some notes about the data:
 |x-fmt/256|Microsoft Publisher|2000|<27/10/2021 would have been extension only|
 |x-fmt/258|Microsoft Visio Drawing|2000-2002|<11/06/2012 should be recharacterised as this was previously a non-specific identification|
 |x-fmt/259|Microsoft Visio Drawing|2002|<11/06/2012 needs recharacterising as the signature has fundamenty changed|
-|x-fmt/263|ZIP Format| |<29/06/2022, however x-fmt/263 is a special case as it is one of the triggers for container ID. Theoretically it should be recharacterised with each container update that includes a Zip trigger, however because zip is very popular as an archival container|
+|x-fmt/263|ZIP Format| |<29/06/2022, however x-fmt/263 is a special case as it is one of the triggers for container ID. Theoretically it should be recharacterised with each container update that includes a Zip trigger, however because zip is very popular as an archival container any recharacterisation of zip should be carefully considered|
 |x-fmt/264|RAR Archive|2|<21/03/2012 would have been extension only. name update|
 |x-fmt/265|Tape Archive Format| |<16/03/2010 would have been extension only|
 |x-fmt/266|GZIP Format| |fmt/1671, introduced in v105 is an alternative .z extension, so any extension-only x-fmt/266 from 26/09/2007 to 29/06/2022 should be recharacterised idey|
