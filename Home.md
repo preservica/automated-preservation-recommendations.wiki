@@ -1,6 +1,6 @@
 Welcome to Preservica's Automated Preservation Recommendations wiki!
 
-This wiki will serve as a home to publicly available preservation recommendations from Preservica. This data will grow over time.
+This wiki will serve as a home to publicly available preservation recommendations from Preservica. This dataset will grow over time.
 
 The first set of recommendations relate to file format identification, specifically based on the PRONOM file format registry. More information can be found on the dedicated page, including a list of [file format re-identification recommendations](File-format-reidentification-recommendations).
 
