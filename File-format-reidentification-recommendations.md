@@ -31,8 +31,8 @@ Some notes about the data:
 |fmt/18|Acrobat PDF 1.4 - Portable Document Format|1.4|<14/02/2022 Possibly a pdf subset such as PDF/A or PDF/X - new PDF/A ID variants were introduced v101|
 |fmt/19|Acrobat PDF 1.5 - Portable Document Format|1.5|<14/02/2022 Possibly a pdf subset such as PDF/A or PDF/X - new PDF/A ID variants were introduced v101|
 |fmt/20|Acrobat PDF 1.6 - Portable Document Format|1.6|<14/02/2022 Possibly a pdf subset such as PDF/A or PDF/X - new PDF/A ID variants were introduced v101|
-|fmt/37|Microsoft Word for Windows Document|1|It appears that almost  of the fmt/37 are likely to have been tentative, extension-only ID, so would recommend recharacterising, however this will most likely cover the same set of other doc file formats that never previously had signatures, e.g. Wordperfect|
-|fmt/38|Microsoft Word for Windows Document|2|It appears that many of the fmt/38 are likely to have been tentative, extension-only ID, so would recommend recharacterising, however this will most likely cover the same set of other doc file formats that never previously had signatures, e.g. Wordperfect|
+|fmt/37|Microsoft Word for Windows Document|1|Any extension-only ID outcome should be recharacterised|
+|fmt/38|Microsoft Word for Windows Document|2|Any extension-only ID outcome should be recharacterised|
 |fmt/40|Microsoft Word Document|97-2003|<17/12/2015 may benefit from recharacterisation due to the more specific format subsets (template, password protected) introduced in signature update 83|
 |fmt/41|Raw JPEG Stream| |<27/10/2021 - could be JPEG subset|
 |fmt/45|Rich Text Format|1.0-1.4|<15/07/2011 should be recharacterised as these may now identify as fmt/355|
