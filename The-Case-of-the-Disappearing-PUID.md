@@ -69,6 +69,8 @@ Any fmt/160 identified with a PRONOM update older than v58 should also be re-ide
 
 ## Conclusions
 
+It is good that the PRONOM entry to represent this version of the TeX/LateX Device Independent Document wasn't actually deleted, and that we can trace this history!
+
 File format entries otherwise do not get deleted as a matter of course and instead if something is no longer relevant then a file format entry may be marked as '_deprecated_,' but should never be outright deleted.
 
 In some ways it is surprising that x-fmt/366 is the only PUID so far to have been lost in this way, but I certainly hope this is the last!
