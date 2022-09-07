@@ -48,7 +48,7 @@ Some notes about the data:
 |fmt/56|Microsoft Excel 3.0 Worksheet (xls)|3|LOW: <28/08/2012 - name update|
 |fmt/57|Microsoft Excel 4.0 Worksheet (xls)|4S|LOW: <22/10/2009 - name update|
 |fmt/58|Microsoft Excel 4.0 Workbook (xls)|4W|LOW: <22/10/2009 - name update|
-|fmt/59|Microsoft Excel 5.0/95 Workbook (xls)|34820|<18/12/2012 could potentially be a different Excel format|
+|fmt/59|Microsoft Excel 5.0/95 Workbook (xls)|5/95|<18/12/2012 could potentially be a different Excel format|
 |fmt/60|Excel 95 Workbook (xls)|7|fmt/60 must be recharacterised as this was deprecated in Signature update 84 - 21/01/2016|
 |fmt/61|Microsoft Excel 97 Workbook (xls)|8|<17/09/2018 may get a more specific outcome|
 |fmt/62|Microsoft Excel 2000-2003 Workbook (xls)|8X|fmt/62 should be recharacterised as they should identify as something else - likely fmt/61 due to the container signature - however fmt/62 should also likely be deprecated unless a more accurate distinct signature can be found|
@@ -164,7 +164,7 @@ Some notes about the data:
 |fmt/278|Internet Message Format| |Should now identified as fmt/950|
 |fmt/279|FLAC (Free Lossless Audio Codec)|1.2.1|LOW: <28/08/2012 - name update|
 |fmt/289|WARC| |<01/10/2020 are likely to get a more specific identification outcome|
-|fmt/325|EndNote Library|44805|LOW: <29/06/2022 name update|
+|fmt/325|EndNote Library|1-9|LOW: <29/06/2022 name update|
 |fmt/335|Dreamweaver Lock File| | fmt/335 <11/06/2012 must be recharacterised due to the now-removed signature. Should be periodically recharacterised as now extension only|
 |fmt/353|Tagged Image File Format| |<27/10/2021 - could be TIFF subset|
 |fmt/367|ESRI World File Format| |fmt/367 should be periodically recharacterised as extension only|
@@ -268,7 +268,7 @@ Some notes about the data:
 |x-fmt/40|AutoCAD dbConnect Template Set| |x-fmt/40 should be periodically recharacterised as extension only. .dbt may benefit from file format research|
 |x-fmt/42|Wordperfect Secondary File|5|This is tentative (extension) ID - BUT care should be taken so that each file is only recharacterised once, not once per PUID|
 |x-fmt/43|Wordperfect Secondary File|5.1/5.2|This is tentative (extension) ID - BUT care should be taken so that each file is only recharacterised once, not once per PUID|
-|x-fmt/47|Micrografx Draw|44593|<21/01/2020 would have been extension only. Name update|
+|x-fmt/47|Micrografx Draw|1-2|<21/01/2020 would have been extension only. Name update|
 |x-fmt/49|AutoCAD Design Web Format|6|<28/08/2012 - name update. <06/12/2010 would have been extension only|
 |x-fmt/51|AutoCAD Drawing Template| |x-fmt/51 should be periodically recharacterised as extension only. .dwt may benefit from file format research|
 |x-fmt/52|Drawing Interchange Format Style Extract| |x-fmt/52 should be periodically recharacterised as extension only. .dxx may benefit from file format research|
@@ -307,12 +307,12 @@ Some notes about the data:
 |x-fmt/113|Microsoft Visio Drawing|5|<11/06/2012 needs recharacterising as the signature has fundamentally changed|
 |x-fmt/114|Lotus 1-2-3 Worksheet|2|<15/07/2011 would have been extension only|
 |x-fmt/115|Lotus 1-2-3 Worksheet|3|<15/07/2011 would have been extension only|
-|x-fmt/116|Lotus 1-2-3 Worksheet|44685|<15/07/2011 would have been extension only. <25/10/2012 name update|
+|x-fmt/116|Lotus 1-2-3 Worksheet|4-5|<15/07/2011 would have been extension only. <25/10/2012 name update|
 |x-fmt/117|Lotus 1-2-3 Worksheet|1|<28/08/2012 slim chance of identifying as MS Works Spreadsheet|
 |x-fmt/118|Microsoft Works Spreadsheet|2|Deprecated as of update v84 - 21/01/2016|
 |x-fmt/119|Windows Metafile Image| |LOW: <21/03/2012 - name update|
 |x-fmt/120|Microsoft Works for Windows|4|x-fmt/120 should be periodicaly recharacterised as extension only|
-|x-fmt/121|Quattro Pro Spreadsheet for DOS|44652|<28/08/2012 would have been extension only. <21/01/2016 name update|
+|x-fmt/121|Quattro Pro Spreadsheet for DOS|1-4|<28/08/2012 would have been extension only. <21/01/2016 name update|
 |x-fmt/122|Quattro Pro Spreadsheet for DOS|5|<28/08/2012 would have been extension only. <21/01/2016 name update|
 |x-fmt/125|Microsoft Excel Toolbar| |x-fmt/125 should be periodically recharacterised as extension only. .xlb may benefit from file format research|
 |x-fmt/128|Microsoft Excel Workspace| |x-fmt/128 should be periodically recharacterised as extension only|
