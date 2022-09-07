@@ -112,11 +112,11 @@ Some notes about the data:
 |fmt/194|FileMaker Pro Database|7+|<11/06/2012 would have been extension only. <25/07/2017 name update|
 |fmt/196|Adobe InDesign Document|CS|<28/08/2013 would have been extension only. <19/07/2013 - name update|
 |fmt/197|InstallShield Compiled Rules File| |<27/10/2021 would have been extension only|
-|fmt/198|MPEG Audio Stream Layer II|Layer II|<15/07/2011 was extension only|
+|fmt/198|MPEG Audio Stream Layer II|Layer II|<15/07/2011 would have been extension only|
 |fmt/199|MPEG-4 Media File| |<14/02/2022 v101 could be a more specific identification outcome, e.g. Canon Raw 3|
 |fmt/200|Material Exchange Format|Operational Pattern 1a|<17/12/2015 may get a more specific outcome|
 |fmt/201|Mathematica Notebook| |fmt/201 should be periodically recharacterised as extension only. May benefit from file format research|
-|fmt/202|Nikon Digital SLR Camera Raw Image File| |<27/03/2015 could be an alternative outcome of DNG, and <18/02/2015 was extension only|
+|fmt/202|Nikon Digital SLR Camera Raw Image File| |<27/03/2015 could be an alternative outcome of DNG, and <18/02/2015 would have been extension only|
 |fmt/203|Ogg Vorbis Codec Compressed Multimedia File| |<15/07/2011 would have been extension only|
 |fmt/205|Synchronized Multimedia Integration Language| |<29/06/2022 would have been extension only|
 |fmt/206|Structured Query Language Data| |fmt/206 should be periodically recharacterised as extension only, although unlikely to ID as anything else|
@@ -196,7 +196,7 @@ Some notes about the data:
 |fmt/646|Apple iWork Keynote|9|<17/09/2018 may have had issue identifying due to erroneous whitespace so could have been extension only|
 |fmt/651|QuarkXPress Project|10|signature was incorrect 21/01/2020 to 27/10/2021 so any fmt/651 that were characterised when v96 or v97 were in use will need to be recharacterised|
 |fmt/657|Open XML Paper Specification| |<08/03/2017 could be specific format subset|
-|fmt/667|Photoshop Curve File| |fmt/667 should be periodically recharacterised as extension only. .acv and .atf may benefit from file format research, although fmt/667 specificy is currently believed to have no viable signature|
+|fmt/667|Photoshop Curve File| |fmt/667 should be periodically recharacterised as extension only. .acv and .atf may benefit from file format research, although fmt/667 specifically is currently believed to have no viable signature|
 |fmt/670|PKCS #7 Crytographic Message File| |<21/01/2020 could be alternative subset|
 |fmt/682|Thumbs DB file|XP|fmt/682 should be periodically recharacterised as extension only|
 |fmt/701|Processing Development Environment| |fmt/701 should be periodically recharacterised as extension only|
@@ -325,12 +325,12 @@ Some notes about the data:
 |x-fmt/137|Electronic Arts Music| |<19/07/2013 would have been extension only|
 |x-fmt/138|Active Server Page| |x-fmt/138 should be periodically recharacterised as extension only, although are extremely unlikely to result in alternative outcome|
 |x-fmt/144|Corel Photo-Paint Image| |<28/06/2016 would have been extension only (2 out of 3 signatures weren't properly applied between v83 and v85)|
-|x-fmt/146|Scitex Continuous Tone Bitmap| |<21/03/2012 was extension only|
-|x-fmt/147|Paradox Database Table|7|<15/07/2011 was extension only|
-|x-fmt/150|Visual FoxPro Database Container File| |<04/01/2012 was extension only|
+|x-fmt/146|Scitex Continuous Tone Bitmap| |<21/03/2012 would have been extension only|
+|x-fmt/147|Paradox Database Table|7|<15/07/2011 would have been extension only|
+|x-fmt/150|Visual FoxPro Database Container File| |<04/01/2012 would have been extension only|
 |x-fmt/151|Micrografx Designer| |<27/02/2014 would have been extension only|
 |x-fmt/152|Digital Video| | x-fmt/152 should be periodically recharacterised as extension only. .dv may benefit from file format research|
-|x-fmt/153|Microsoft Windows Enhanced Metafile|1|<15/07/2011 was extension only|
+|x-fmt/153|Microsoft Windows Enhanced Metafile|1|<15/07/2011 would have been extension only|
 |x-fmt/155|AutoCAD Film Roll| |x-fmt/155 should be periodically recharacterised as extension only. .flm may benefit from file format research|
 |x-fmt/156|Ventura Publisher| | x-fmt/156 should be periodically recharacterised as extension only.  .gen may benefit from file format research|
 |x-fmt/157|Interchange File| |<17/09/2018 could be a more specific subset|
