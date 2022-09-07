@@ -7,3 +7,4 @@ These stories assume a basic familiarity with the [PRONOM file format registry](
 ### The stories
 
 [The Case of the Disappearing PUID](The-Case-of-the-Disappearing-PUID)
+[Let's Get Our Priorities Right](Let's-Get-Our-Priorities-Right)
