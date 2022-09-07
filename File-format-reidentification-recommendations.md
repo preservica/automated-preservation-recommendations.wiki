@@ -3,7 +3,7 @@ The list below represents a set of recommendations for the re-identification of 
 Some notes about the data:
 * Many recommendations reflect historic or current identification uncertainty.
 * Where a date is used, e.g. <01/05/2013, dates are given in DD/MM/YYYY format.
-* Dates given represent the release date of the PRONOM update in which the significant change has occurred, not the date in which that PRONOM update has been implemented in any particular system. A fuller way to express the purpose of a date given is typically "files that were last identified with a PRONOM data version older than this date."
+* Dates given represent the release date of the PRONOM update in which the significant change has occurred, not the date in which that PRONOM update has been implemented in any particular system. A fuller way to express the purpose of a date given is: "files that were last identified with a PRONOM data version older than this date."
 * Deprecated formats should usually be re-identified at the earliest opportunity.
 * File formats that have never had a 'signature-based' identification mechanism (i.e. those that were identified by extension alone) may benefit from periodic re-identification, in case PRONOM has been updated with a matching signature pattern that will result in a more certain identification outcome. Note that some formats, such as CSV or plain text files may never be able to be given a file format identification signature, so these may be poor candidates for re-identification as are unlikely to gain a new positive identification outcome.
 * Files that previously lacked a positive 'signature-based' identification outcome in cases where the reported file format now has one, are likely to benefit from one-off re-identification, as they should either gain a positive identification outcome, or may no longer be presumed to be of a given format type, which can be a useful prompt for further investigation to uncover the specific format.
@@ -31,7 +31,7 @@ Some notes about the data:
 |fmt/18|Acrobat PDF 1.4 - Portable Document Format|1.4|<14/02/2022 Possibly a pdf subset such as PDF/A or PDF/X - new PDF/A ID variants were introduced v101|
 |fmt/19|Acrobat PDF 1.5 - Portable Document Format|1.5|<14/02/2022 Possibly a pdf subset such as PDF/A or PDF/X - new PDF/A ID variants were introduced v101|
 |fmt/20|Acrobat PDF 1.6 - Portable Document Format|1.6|<14/02/2022 Possibly a pdf subset such as PDF/A or PDF/X - new PDF/A ID variants were introduced v101|
-|fmt/37|Microsoft Word for Windows Document|1|It appears that almost  of the fmt/37 are likely to have been tentative, extension-only ID, so would recommend recharacterising, however this will most likely cover the same set of other doc file formats that never previously had signatures, e.g. Wordperf|
+|fmt/37|Microsoft Word for Windows Document|1|It appears that almost  of the fmt/37 are likely to have been tentative, extension-only ID, so would recommend recharacterising, however this will most likely cover the same set of other doc file formats that never previously had signatures, e.g. Wordperfect|
 |fmt/38|Microsoft Word for Windows Document|2|It appears that many of the fmt/38 are likely to have been tentative, extension-only ID, so would recommend recharacterising, however this will most likely cover the same set of other doc file formats that never previously had signatures, e.g. Wordperfect|
 |fmt/40|Microsoft Word Document|97-2003|<17/12/2015 may benefit from recharacterisation due to the more specific format subsets (template, password protected) introduced in signature update 83|
 |fmt/41|Raw JPEG Stream| |<27/10/2021 - could be JPEG subset|
@@ -117,7 +117,7 @@ Some notes about the data:
 |fmt/196|Adobe InDesign Document|CS|<28/08/2013 would have been extension only. <19/07/2013 - name update|
 |fmt/197|InstallShield Compiled Rules File| |<27/10/2021 would have been extension only|
 |fmt/198|MPEG Audio Stream Layer II|Layer II|<15/07/2011 was extension only|
-|fmt/199|MPEG-4 Media File| |<14/02/2022 v101 could be a more specific identification outcome as Canon Raw 3|
+|fmt/199|MPEG-4 Media File| |<14/02/2022 v101 could be a more specific identification outcome, e.g. Canon Raw 3|
 |fmt/200|Material Exchange Format|Operational Pattern 1a|<17/12/2015 may get a more specific outcome|
 |fmt/201|Mathematica Notebook| |fmt/201 should be periodically recharacterised as extension only. May benefit from file format research|
 |fmt/202|Nikon Digital SLR Camera Raw Image File| |<27/03/2015 could be an alternative outcome of DNG, and <18/02/2015 was extension only|
