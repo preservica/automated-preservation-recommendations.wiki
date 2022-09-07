@@ -2,7 +2,7 @@ The list below represents a set of recommendations for the re-identification of 
 
 Some notes about the data:
 * Many recommendations reflect historic or current identification uncertainty.
-* Where a date is used, e.g. <01/05/2013, dates are given in DD/MM/YYYY format.
+* Where a date is used, e.g. <01/05/2013, dates are currently given in DD/MM/YYYY format. This will be adjusted soon to resolve any confusion or ambiguity
 * Dates given represent the release date of the PRONOM update in which the significant change has occurred, not the date in which that PRONOM update has been implemented in any particular system. A fuller way to express the purpose of a date given is: "files that were last identified with a PRONOM data version older than this date."
 * Deprecated formats should usually be re-identified at the earliest opportunity.
 * File formats that have never had a 'signature-based' identification mechanism (i.e. those that were identified by extension alone) may benefit from periodic re-identification, in case PRONOM has been updated with a matching signature pattern that will result in a more certain identification outcome. Note that some formats, such as CSV or plain text files may never be able to be given a file format identification signature, so these may be poor candidates for re-identification as are unlikely to gain a new positive identification outcome.
