@@ -28,6 +28,8 @@ The editorial interface for PRONOM has long been a Microsoft Access front-end, b
 
 When a new format is added to PRONOM it is automatically given an x-fmt PUID, and the data entrant needs to press a button to allocate a final fmt PUID. Once the button has been pressed, it can't be reversed without directly editing the underlying data in the database at the back-end, as opposed to the front-end editorial interface.
 
+## Tracing the history
+
 A secondary identifier exists for every format in addition to the PUID - a simple, sequential primary key, common to any relational database technology, in this case the FileFormat ID, so looking back at the data (for example from the [v10 PRONOM update](https://cdn.nationalarchives.gov.uk/documents/DROID_SignatureFile_V10.xml)) we see:
 
 ```
