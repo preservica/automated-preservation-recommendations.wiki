@@ -40,4 +40,4 @@ Since VOB files typically have a .vob extension, is may be more efficient to tar
 
 This is the only instance I've found where the priority was incorrectly set in this manner over 15+ years of PRONOM data being public so this is an extremely rare occurrence. 
 
-If using a tool such as [DROID for file format identification](https://www.nationalarchives.gov.uk/information-management/manage-information/preserving-digital-records/droid/), an error such as this may be spotted if DROID report a 'file format extension mismatch' so such warnings are always worth investigating further.
+If using a tool such as [DROID for file format identification](https://www.nationalarchives.gov.uk/information-management/manage-information/preserving-digital-records/droid/), an error such as this may be spotted if DROID reports a 'file format extension mismatch' so such warnings are always worth investigating further.
