@@ -30,7 +30,7 @@ When a new format is added to PRONOM it is automatically given an x-fmt PUID, an
 
 ## Tracing the history
 
-A secondary identifier exists for every format in addition to the PUID - a simple, sequential primary key, common to any relational database technology, in this case the FileFormat ID, so looking back at the data (for example from the [v10 PRONOM update](https://cdn.nationalarchives.gov.uk/documents/DROID_SignatureFile_V10.xml)) we see:
+A secondary identifier exists for every format in addition to the PUID - a simple, sequential primary key, common to any relational database technology, in this case called the FileFormat ID. Looking back at the data, for example from the [v10 PRONOM update](https://cdn.nationalarchives.gov.uk/documents/DROID_SignatureFile_V10.xml) we see:
 
 ```
 <FileFormat ID="532" Name="TeX/LaTeX Device-Independent Document" PUID="x-fmt/366">
