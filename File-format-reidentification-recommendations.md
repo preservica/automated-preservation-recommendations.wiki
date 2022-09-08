@@ -9,7 +9,8 @@ Some notes about the data:
 * Files that previously lacked a positive 'signature-based' identification outcome in cases where the reported file format now has one, are likely to benefit from one-off re-identification, as they should either gain a positive identification outcome, or may no longer be presumed to be of a given format type, which can be a useful prompt for further investigation to uncover the specific format.
 * Entries marked 'name update' alone are generally considered low priority. Re-identification in this case is likely beneficial for consistency, particularly with regard to file format reports.
 * The term 'recharacterize' is used throughout the data as it is usually the recharacterization workflow in Preservica that will trigger a re-identification process, from which further recharacterization (and migration) processes may follow, depending on your format policies.
-* This data will continue to be updated, particularly following a PRONOM update. Visit often!
+* This data is not yet a full assessment of every format in PRONOM. The initial update is based on assessment of approximately 1,100 PRONOM entries.
+* This data will continue to be updated, particularly following PRONOM updates. Visit often!
 
 |PUID |Format Name |Format Version |Recommended Action |
 |-----|-----|-----|-----|
