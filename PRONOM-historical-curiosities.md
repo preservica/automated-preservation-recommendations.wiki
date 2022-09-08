@@ -6,6 +6,6 @@ These stories assume a basic familiarity with the [PRONOM file format registry](
 
 ### The stories
 
-* [The Case of the Disappearing PUID](The-Case-of-the-Disappearing-PUID)
+* [The Strange Case of the Disappearing PUID](The-Strange-Case-of-the-Disappearing-PUID)
 * [Let's Get Our Priorities Right](Let's-Get-Our-Priorities-Right)
 * [Rogue Version One: A SIARD Story](https://github.com/preservica/automated-preservation-recommendations/wiki/Rogue-Version-One:-A-SIARD-Story)
