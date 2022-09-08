@@ -87,6 +87,7 @@ Some notes about the data:
 |fmt/157|Acrobat PDF/X - Portable Document Format - Exchange 1a:2001| |LOW: <22/10/2009 - name update|
 |fmt/158|Acrobat PDF/X - Portable Document Format - Exchange 3:2002| |LOW: <22/10/2009 - name update|
 |fmt/160|TeX/LaTeX Device Independent Document| |<21/03/2012 would have been extension only. name update|
+|fmt/161|SIARD (Software-Independent Archiving of Relational Databases)|1.0|Any fmt/161 identified with a PRONOM update older than v73 - 27 February 2014 should certainly be recharacterized to ensure naming consistency and to avoid the confusion of having an incorrect version number. Any fmt/161 identified with a PRONOM update older than v89 - 8 March 2017 that identified by extension only would benefit from re-identification, as these may have been early instances of SIARD 2.0|
 |fmt/162|Microsoft Multiplan|4|fmt/162 should be periodically recharacterized as extension only. May benefit from file format research|
 |fmt/163|Microsoft Works Word Processor 1-3 for DOS and 2 for Windows| |<18/12/2012 would have been extension only. name update|
 |fmt/164|Microsoft Works Word Processor for DOS|1.12|Deprecated as of update v66 - 18/12/2012|
