@@ -36,6 +36,6 @@ Version numbers are occasionally updated within PRONOM. Commonly this is done to
 
 In this case the denotation of version 2.0 at a time long before the file format had a version 2.0 specification may have been a mistake or a misinterpretation of the initial specification, so the adjustment in v73 was probably the correct decision at the time. 
 
-It's simply unfortunate that the later introduction of the file format SIARD 2.0 means that the have been two separate PRONOM PUIDs associated with 'SIARD 2.0' at different times. This is thankfully an extremely rare and unusual occurrence!
+It's simply unfortunate that the later introduction of the file format SIARD 2.0 means that there have been two separate PRONOM PUIDs associated with 'SIARD 2.0' at different times. This is thankfully an extremely rare and unusual occurrence!
 
 
