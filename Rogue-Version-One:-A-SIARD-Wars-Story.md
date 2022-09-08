@@ -6,7 +6,7 @@ As its name suggests, it is a format designed for the archiving of relational da
 
 ## SIARD in PRONOM
 
-SIARD was introduced into PRONOM in the [v21 update back 8 September 2009](https://cdn.nationalarchives.gov.uk/documents/DROID_SignatureFile_V21.xml). It was given the [PUID fmt/161](https://www.nationalarchives.gov.uk/PRONOM/fmt/161) and had the following information:
+SIARD was introduced into PRONOM in the [v21 update back on 8 September 2009](https://cdn.nationalarchives.gov.uk/documents/DROID_SignatureFile_V21.xml). It was given the [PUID fmt/161](https://www.nationalarchives.gov.uk/PRONOM/fmt/161) and had the following information:
 
 ```
 <FileFormat ID="876" Name="Software-Independent Archiving of Relational Databases" Version="2.0" PUID="fmt/161">
