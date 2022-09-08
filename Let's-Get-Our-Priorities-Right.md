@@ -1,6 +1,6 @@
 ## How PRONOM prioritization works
 
-While a lot of file formats are designed from the ground-up using fundamental data structures, many file formats are instead based on other file formats, and simply extend the format in some way to meet a specific need
+While a lot of file formats are designed from the ground-up using fundamental data structures, many file formats are instead based on other file formats, and simply extend base formats in some way to meet their specific need.
 
 Indeed some file formats, such as [Extensible Markup Language (XML)](https://www.nationalarchives.gov.uk/PRONOM/fmt/101), are well suited to act as a structural format that can be extended to suit the needs of diverse types of data. XML-based formats include [Scalable Vector Graphics](https://www.nationalarchives.gov.uk/PRONOM/fmt/91) (for [vector-based images](https://en.wikipedia.org/wiki/Vector_graphics)), [Keyhole Markup Language](https://www.nationalarchives.gov.uk/PRONOM/fmt/244) (used by Google Maps), and [Music XML](https://www.nationalarchives.gov.uk/PRONOM/fmt/896) (for representing music notation).
 
