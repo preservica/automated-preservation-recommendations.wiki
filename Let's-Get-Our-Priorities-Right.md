@@ -22,7 +22,7 @@ VOB was added to PRONOM in the v60 update on 11 June 2012 and the priority relat
 
 `x-fmt/386 MPEG-2 Video Format has priority over fmt/425 Video Object File`
 
-Then keen-eyed among you may have spotted that in this case the more general format has been given priority over the more specific format - the wrong way around!
+The keen-eyed among you may have spotted that in this case the more general format has been given priority over the more specific format - the wrong way around!
 
 This was corrected in the v78 update on 23 September 2014 to:
 
