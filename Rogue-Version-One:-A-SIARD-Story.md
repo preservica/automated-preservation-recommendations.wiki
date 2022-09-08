@@ -34,7 +34,7 @@ Any fmt/161 identified with a PRONOM update older than v89 - 8 March 2017 that i
 
 Version numbers are occasionally updated within PRONOM. Commonly this is done to make a very precise version number a little more general, so e.g. version 2.0 might instead become version 2.x, or version 1 might become version 1-3, to reflect that the underlying file format didn't change across multiple software versions.
 
-In this case the denotation of version 2.0 at a time long before the file format had a version 2.0 specification may have been a mistake or a misinterpretation of the initial specification, so the correction in v73 was probably the correct decision at the time. 
+In this case the denotation of version 2.0 at a time long before the file format had a version 2.0 specification may have been a mistake or a misinterpretation of the initial specification, so the adjustment in v73 was probably the correct decision at the time. 
 
 It's simply unfortunate that the later introduction of the file format SIARD 2.0 means that the have been two separate PRONOM PUIDs associated with 'SIARD 2.0' at different times. This is thankfully an extremely rare and unusual occurrence!
 
