@@ -22,7 +22,7 @@ A file format identification signature was associated with fmt/161 from v38 onwa
 
 The SIARD 2.0 file format launched the following year, and it was later added to PRONOM in the [v89 update, on 8 March 2017](https://cdn.nationalarchives.gov.uk/documents/DROID_SignatureFile_V89.xml), as [fmt/995 'SIARD (Software-Independent Archiving of Relational Databases) 2.0.'](https://www.nationalarchives.gov.uk/PRONOM/fmt/995)
 
-SIARD 2.1 was added in the [v94 update on 17 September 2018](https://cdn.nationalarchives.gov.uk/documents/DROID_SignatureFile_V94.xml), and at the time of writing, SIARD 2.2, for which the specification was formally approved in August 2021 has yet to be added to PRONOM.
+SIARD 2.1 was added in the [v94 update on 17 September 2018](https://cdn.nationalarchives.gov.uk/documents/DROID_SignatureFile_V94.xml), and at the time of writing, [SIARD 2.2, for which the specification was formally approved in August 2021](https://siard.dilcis.eu/specification/SIARD_2_2.pdf) has yet to be added to PRONOM.
 
 ## Implications for file format identification
 
