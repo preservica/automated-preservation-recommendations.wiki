@@ -1,6 +1,6 @@
 ## Introducing SIARD
 
-The [Software Independent Archiving of Relational Databases (SIARD)](https://siard.dilcis.eu/) format was originally developed by the Swiss Federal Archives, with version 1.0 launching in 2007, and version 2.0 following in 2015.
+The [Software Independent Archiving of Relational Databases (SIARD)](https://siard.dilcis.eu/) file format was originally developed by the Swiss Federal Archives, with version 1.0 launching in 2007, and version 2.0 following in 2015.
 
 As its name suggests, it is a format designed for the archiving of relational databases and can handle such databases from a range of vendors. It effectively flattens the original database structure into a package containing predominantly XML data.
 
