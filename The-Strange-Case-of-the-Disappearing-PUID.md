@@ -1,6 +1,6 @@
 ## PUIDs
 
-PRONOM Unique Identifiers (PUIDs) are supposed to be persistent, and are created in a sequential order. An historic quirk means that file format PUIDs either follow an 'fmt/xxx' or an 'x-fmt/xxx' form, where xxx represents a numeric value.
+PRONOM Unique Identifiers (PUIDs) were designed to be persistent, and are allocated in a sequential order. An historic quirk means that file format PUIDs either follow an 'fmt/xxx' or an 'x-fmt/xxx' form, where xxx represents a numeric value.
 
 Creating an ordered list of PRONOM PUIDs reveals a discrepancy however:
 
@@ -12,11 +12,11 @@ Creating an ordered list of PRONOM PUIDs reveals a discrepancy however:
 |x-fmt/368|VisiCalc Database||
 |x-fmt/369|Vista Pro Graphics||
 
-**So what happend to x-fmt/366?**
+**So what happened to x-fmt/366?**
 
 ## The origin of x-fmt PUIDs
 
-The [PRONOM Unique Identifier Scheme](https://www.nationalarchives.gov.uk/aboutapps/pronom/pdf/pronom_unique_identifier_scheme.pdf) explains that the 'x-' token is used to "provide temporary, private or experimental namespaces." In essence this means that they were designed as temporary identifiers and arguably should never have been made available to the public in the first place. 
+The [PRONOM Unique Identifier Scheme](https://www.nationalarchives.gov.uk/aboutapps/pronom/pdf/pronom_unique_identifier_scheme.pdf) explains that the 'x-' token is used to "provide temporary, private or experimental namespaces." In essence this means that they were designed as temporary identifiers and arguably should never have been made available on the public version of PRONOM. 
 
 In practice x-fmt PUIDs kept being made public up until the v17 PRONOM update on 5 June 2009. Deeper analysis has revealed that in almost all cases, x-fmt PUIDs at the time of addition to PRONOM did not have associated file format identification signatures, whereas until that time almost all standard fmt PUIDs did. The PRONOM community of researchers has since bridged that gap so today a significant proportion of x-fmt PUIDs do now have identification signatures.
 
