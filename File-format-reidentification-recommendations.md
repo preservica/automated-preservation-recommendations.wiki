@@ -70,7 +70,7 @@ Some notes about the data:
 |fmt/123|Encapsulated PostScript File Format|2|<19/07/2013 may have a more specific outcome|
 |fmt/124|Encapsulated PostScript File Format|3|<19/07/2013 may have a more specific outcome|
 |fmt/131|Advanced Systems Format| |<25/10/2012 could be alternative subset|
-|fmt/134|MPEG 1/2 Audio Layer 3| |<29/06/2022 should be recharacterized due to potential for unexpected ID clashes. It would be ideal if this could be limited to files that previously had multiple identification, and it may be worth limiting to those last identified with a range starting |
+|fmt/134|MPEG 1/2 Audio Layer 3| |<29/06/2022 should be recharacterized due to potential for unexpected ID clashes. It would be ideal if this could be limited to files that previously had multiple identification|
 |fmt/137|OpenDocument Spreadsheet|1|LOW: <01/12/2010 - name update|
 |fmt/141|Waveform Audio (PCMWAVEFORMAT)| |<18/02/2015 may be more specific WAV type. <21/03/2012 would have been extension only|
 |fmt/142|Waveform Audio (WAVEFORMATEX)| |<01/10/2020 should be recharacterized as may now have a more specific identification outcome. <28/08/2012 there is a chance that this will instead be fmt/143|
