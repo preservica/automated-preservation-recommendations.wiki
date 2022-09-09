@@ -14,6 +14,8 @@ The [Video Object format (VOB)]((https://www.nationalarchives.gov.uk/PRONOM/fmt/
 
 VOB is based on the MPEG Program Stream file format used by MPEG-1 and MPEG-2, but has some specific restrictions including the presence of a 'Private Stream' that PRONOM relies upon for identification purposes.
 
+VOB files should be playable with any media player that can handle MPEG-1 & MPEG-2.
+
 ## When prioritization goes wrong
 
 VOB was added to PRONOM in the v60 update on 11 June 2012 and the priority relationships were set as:
@@ -34,7 +36,7 @@ This was corrected in the v78 update on 23 September 2014 to:
 
 While this error was present, any actual VOB files would have identified as either MPEG-1 or MPEG2, so any x-fmt/385 or x-fmt/386 identified using a PRONOM update older than v78 may benefit from re-identification. 
 
-Since VOB files typically have a .vob extension, is may be more efficient to target any x-fmt/385 or x-fmt/386 that have a .vob extension, although file extensions are easily changed so this may not capture all VOB files.
+Since VOB files typically have a .vob extension, it may be more efficient to target any x-fmt/385 or x-fmt/386 that have a .vob extension, although file extensions are easily changed so this may not capture all VOB files.
 
 ## Conclusions
 
