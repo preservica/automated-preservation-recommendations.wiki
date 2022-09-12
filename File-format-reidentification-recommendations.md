@@ -243,7 +243,7 @@ Some notes about the data:
 |fmt/1369|Error File| |fmt/1369 should be periodically recharacterized as extension only, but unlikely to result in new identification.|
 |fmt/1423|HP TRIM Outlook Saved Message File| |fmt/1423 should be periodically recharacterized as extension only|
 |fmt/1427|MacDraw|II|signature currently overlaps with x-fmt/80 and correction is needed|
-|fmt/1600|#N/A| |This extension-only entry is too specific. .dat should have a more generic PUID and a request has been made to the PRONOM team|
+|fmt/1600|ESRI ArcInfo DAT File (Internal)| |This extension-only entry is too specific. .dat should have a more generic PUID and a request has been made to the PRONOM team|
 |x-fmt/1|Microsoft Word for Macintosh Document|3|<15/07/2011 would have been extension only. Name update|
 |x-fmt/2|Microsoft Word for Macintosh Document|6|Deprecated as of v84 21/01/2016. Previously tentative (extension) ID only  - BUT care should be taken so that each file is only recharacterized once, not once per PUID.|
 |x-fmt/6|FoxPro Database|2|x-fmt/6 should be periodically recharacterized as extension only. .dbf has a clutch of formats without signature so may benefit from file format research|
