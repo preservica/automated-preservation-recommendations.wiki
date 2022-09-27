@@ -229,7 +229,7 @@ Some notes about the data:
 |fmt/978|3DS Max| |<27/10/2021 could be alternative format subset|
 |fmt/984|Binary Property List| |<21/01/2020 may have a more specific outcome|
 |fmt/991|SHA256 File| |fmt/991 should be periodically recharacterized as extension only, however these are unlikely to result in anything better|
-|fmt/993|MD5 File| |fmt/993 should be periodically recharacterized as extension only, however these are unlikely to result in anything better if they are just PHP files|
+|fmt/993|MD5 File| |fmt/993 should be periodically recharacterized as extension only, however these are unlikely to result in anything better|
 |fmt/1062|Hasselblad 3FR Raw Image| |fmt/1062 must be recharacterized - May result in fmt/353 currently. It would be beneficial to implement a new signature for fmt/1062|
 |fmt/1087|FAT Disk Image| |<14/02/2022 could be fmt/1609 exFAT|
 |fmt/1088|Visual Basic (VB) File| |fmt/1088 should be periodically recharacterized as extension only, although unlikely to result in alternative outcome|
