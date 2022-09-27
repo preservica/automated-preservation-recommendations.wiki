@@ -80,7 +80,7 @@ Some notes about the data:
 |fmt/146|Acrobat PDF/X - Portable Document Format - Exchange 1a:2003| |LOW: <22/10/2009 - name update|
 |fmt/147|Acrobat PDF/X - Portable Document Format - Exchange 2:2003| |<28/08/2012 would have been extension only. <22/10/2009 - name update|
 |fmt/148|Acrobat PDF/X - Portable Document Format - Exchange 3:2003| |<28/08/2012 would have been extension only. <22/10/2009 - name update|
-|fmt/151|JPX (JPEG 2000 part 2)| |<22/10/2009 would have been extension only|
+|fmt/151|JPX (JPEG 2000 part 2)| |<28/08/2012 would have been extension only|
 |fmt/153|Tagged Image File Format for Image Technology (TIFF/IT)| |fmt/153 should be periodically recharacterized as extension only|
 |fmt/154|Tagged Image File Format for Electronic Photography (TIFF/EP)| |<27/03/2015 could get alternative identification outcome|
 |fmt/155|Geographic Tagged Image File Format (GeoTIFF)| |<11/06/2012 would have been extension only|
