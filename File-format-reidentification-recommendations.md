@@ -200,7 +200,6 @@ Some notes about the data:
 |fmt/657|Open XML Paper Specification| |<08/03/2017 could be specific format subset|
 |fmt/667|Photoshop Curve File| |fmt/667 should be periodically recharacterized as extension only. .acv and .atf may benefit from file format research, although fmt/667 specifically is currently believed to have no viable signature|
 |fmt/670|PKCS #7 Crytographic Message File| |<21/01/2020 could be alternative subset|
-|fmt/682|Thumbs DB file|XP|fmt/682 should be periodically recharacterized as extension only|
 |fmt/701|Processing Development Environment| |fmt/701 should be periodically recharacterized as extension only|
 |fmt/720|MBOX| |fmt/720 should be periodically recharacterized as extension only, but unlikely to result in new identification.|
 |fmt/729|SQLite Database File Format|3|<29/06/2022 may be more specific subset of sqlite|
