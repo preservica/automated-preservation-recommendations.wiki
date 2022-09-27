@@ -221,7 +221,6 @@ Some notes about the data:
 |fmt/884|AXD HTTP Handler File| |fmt/884 should be periodically recharacterized as extension only|
 |fmt/885|BASIC File| |fmt/885 should be periodically recharacterized as extension only, but unlikely to result in new identification.|
 |fmt/886|HTML Components| |fmt/886 should be periodically recharacterized as extension only, but unlikely to result in new identification.|
-|fmt/904|Bluetooth Snoop Packet Capture| |fmt/904 should be periodically recharacterized as extension only|
 |fmt/938|Python Script File| |fmt/938 should be periodically recharacterized as extension only, although are extremely unlikely to result in alternative outcome|
 |fmt/941|Back Up File| |fmt/941 should be periodically recharacterized as extension only|
 |fmt/949|WordPerfect|4.0/4.1/4.2|fmt/949 should be periodically recharacterized as extension only. It isn't currently possible to create a signature for this format|
