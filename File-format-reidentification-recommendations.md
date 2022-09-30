@@ -334,7 +334,6 @@ Some notes about the data:
 |x-fmt/155|AutoCAD Film Roll| |x-fmt/155 should be periodically recharacterized as extension only. .flm may benefit from file format research|
 |x-fmt/156|Ventura Publisher| | x-fmt/156 should be periodically recharacterized as extension only.  .gen may benefit from file format research|
 |x-fmt/157|Interchange File| |<17/09/2018 could be a more specific subset|
-|x-fmt/157|Interchange File| |<04/01/2012 - could be an IFF subset|
 |x-fmt/159|GEM Image| |<06/12/2010 would have been extension only|
 |x-fmt/160|Java Servlet Page| |x-fmt/160 should be periodically recharacterized as extension only|
 |x-fmt/161|MacPaint Image|1|<01/10/2020 would have been extension only|
