@@ -484,6 +484,7 @@ Some notes about the data:
 |x-fmt/413|Batch file (executable)| |x-fmt/413 should be periodically recharacterized as extension only, however these are unlikely to result in anything better if they are just .bat files|
 |x-fmt/414|Windows Cabinet File| |<27/10/2021 could be more specific MSCF subtype|
 |x-fmt/416|BinHex Binary Text| |<06/12/2010 would have been extension only. Name update|
+|x-fmt/418|Icon File Format| |<05/04/2011 would have been extension only|
 |x-fmt/419|DVD data file and backup data file| |<28/08/2012 would have been extension only. Name update|
 |x-fmt/420|Windows Setup File| |<05/04/2011 would have been extension only|
 |x-fmt/421|Text Configuration file| |x-fmt/421 should be periodically recharacterized as extension only, however these are unlikely to result in anything better if they are just ini files|
