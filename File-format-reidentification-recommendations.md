@@ -454,7 +454,7 @@ Some notes about the data:
 |x-fmt/363|SuperCalc Spreadsheet|4|<21/03/2012 would have been extension only|
 |x-fmt/364|SuperCalc Spreadsheet|5|<21/03/2012 would have been extension only|
 |x-fmt/365|TeX Binary File| |x-fmt/365 should be periodically recharacterized as extension only|
-|x-fmt/367|Truevision TGA Bitmap|1|<21/03/2012 would have been extension only|
+|x-fmt/367|Truevision TGA Bitmap|1|<21/01/2016 could get alternative ID|
 |x-fmt/369|Vista Pro Graphics| |x-fmt/369 should be periodically recharacterized as extension only. .dem may benefit from file format research|
 |x-fmt/374|CorelDraw Drawing|9|<06/12/2010 would have been extension only|
 |x-fmt/375|CorelDraw Drawing|10|<06/12/2010 would have been extension only|
