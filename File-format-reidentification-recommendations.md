@@ -12,6 +12,71 @@ Some notes about the data:
 * This data is not yet a full assessment of every format in PRONOM. The initial update is based on assessment of approximately 1,100 PRONOM entries.
 * This data will continue to be updated, particularly following PRONOM updates. Visit often!
 
+Recommendations from V112
+|PUID |Format Name |Format Version |Recommended Action |
+|-----|-----|-----|-----|
+|x-fmt/13|Tab-separated Values||Name update|
+|x-fmt/128|Microsoft Excel Workspace File||Name update and lower than fmt/1858|
+|x-fmt/415|Java Class File||Name update|
+|fmt/275|Microsoft Access Database File|2007|Name update|
+|fmt/803|Encase Image File/Expert Witness Compression File||Name update|
+|fmt/938|Python Source Code File||Name update|
+|fmt/175|Microsoft Excel for Macintosh|2001|Deprecated|
+|fmt/176|Microsoft Excel for Macintosh|2002|Deprecated|
+|fmt/177|Microsoft Excel for Macintosh|2004|Deprecated|
+|fmt/101|Extensible Markup Language|1.0|new lower priorities|
+|fmt/438|Digital Negative Format (DNG)|1.3|lower priority than fmt/1849|
+|x-fmt/394|WordPerfect for MS-DOS/Windows Document|5.1|lower priority than fmt/1850|
+|fmt/1725|Capture One Settings File ||lower priority than fmt/1857|
+
+Recommendations from V110-111
+|PUID |Format Name |Format Version |Recommended Action |
+|-----|-----|-----|-----|
+|x-fmt/44|WordPerfect for MS-DOS/Windows Document|6.x|Name update|
+|x-fmt/66|Microsoft Access Database File|2.0|Name update|
+|x-fmt/102|3D Studio (DOS) 2D Shape File||Name update; Previously extension only|
+|x-fmt/238|Microsoft Access Database File|95|Name update|
+|x-fmt/239|Microsoft Access Database File|97|Name update|
+|x-fmt/240|Microsoft Access Database File|2000|Name update|
+|x-fmt/241|Microsoft Access Database File|2002|Name update|
+|fmt/470|Asymetrix Toolbook File|1-5|Name update; Previous signature was very general and new format versions now introduced|
+|fmt/645|Exchangeable Image File Format (Compressed)|2.21|Name update|
+|fmt/1215|Reduced Resolution Dataset||Name update|
+|fmt/1315|GL Transmission Format (Text)|2.x|Name update|
+|x-fmt/120|Microsoft Works for Windows|4.0|Deprecated|
+|x-fmt/414|Windows Cabinet File||Multiple new lower priorities|
+|fmt/1280|NCH Dictation Audio File||New lower priority than x-fmt/394 WordPerfect for MS-DOS/Windows Document 5.1|
+|fmt/899|Windows Portable Executable 32 bit||New lower priority than fmt/1795 Asymetrix Toolbook File 6-11.5|
+|fmt/101|Extensible Markup Language 1.0||Multiple new lower priorities|
+|fmt/134|MPEG 1/2 Audio Layer 3||Multiple new lower priorities|
+|fmt/102|Extensible Hypertext Markup Language 1.0||Has been (incorrectly) given lower priority to two formats in v110. One is corrected in v111, one remains.|
+|fmt/729|SQLite Database File Format 3||New lower priority than fmt/1826 Audacity Project File 3.x|
+|fmt/412|Microsoft Word for Windows 2007 onwards||New lower priority than fmt/1827 DOCX Strict OOXML Document 2007 onwards|
+|fmt/214|Microsoft Excel for Windows 2007 onwards||New lower priority than fmt/1828 XLSX Strict OOXML Spreadsheet 2007 onwards|
+|fmt/215|Microsoft Powerpoint for Windows 2007 onwards||New lower priority than fmt/1829 PPTX Strict OOXML Presentation 2007 onwards|
+|x-fmt/387|Exchangeable Image File Format (Uncompressed) 2.2||Multiple new lower priorities (DNG versions)|
+|x-fmt/388|Exchangeable Image File Format (Uncompressed) 2.1||Multiple new lower priorities (DNG versions)|
+|x-fmt/399|Exchangeable Image File Format (Uncompressed) 2.0||Multiple new lower priorities (DNG versions)|
+|fmt/154|Tagged Image File Format for Electronic Photography (TIFF/EP) ||Multiple new lower priorities (DNG versions)|
+|fmt/202|Nikon Digital SLR Camera Raw Image File ||Multiple new lower priorities (DNG versions)|
+|fmt/353|Tagged Image File Format ||Multiple new lower priorities (DNG versions)|
+|fmt/1218|SubRip Subtitle File||Previously extension only|
+
+Recommendations from V109
+|PUID |Format Name |Format Version |Recommended Action |
+|-----|-----|-----|-----|
+|x-fmt/422|Java Language Source Code File||Name update|
+|fmt/198|MPEG Audio Stream Layer II||Name update|
+|fmt/1062|Hasselblad 3FR Raw Image||New signature implemented|
+|fmt/353|TIFF||New signature for fmt/1062 that has higher priority|
+|x-fmt/387|Exchangeable Image File Format (Uncompressed)|2.2|New signature for fmt/1062 that has higher priority|
+|x-fmt/388|Exchangeable Image File Format (Uncompressed)|2.1|New signature for fmt/1062 that has higher priority|
+|x-fmt/399|Exchangeable Image File Format (Uncompressed)|2|New signature for fmt/1062 that has higher priority|
+|x-fmt/406|Postscript|2|Problem with fmt/123 between 10/03/2022 and 01/11/2022|
+|fmt/142|Waveform Audio (WAVEFORMATEX)||<01/11/2022 very small chance of false positive that should be fmt/143|
+
+Recommendations up to V108
+
 |PUID |Format Name |Format Version |Recommended Action |
 |-----|-----|-----|-----|
 |fmt/1|Broadcast WAVE|0 Generic|<18/02/2015 must be recharacterized as these will now have a non-generic identification|
